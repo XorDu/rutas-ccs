@@ -1,0 +1,619 @@
+[
+  {
+    "id": "los-jardines",
+    "name": "Los Jardines",
+    "kind": "urbanizacion",
+    "coords": [10.4589571, -66.9165304],
+    "aliases": ["Metro Los Jardines", "Barrio Los Jardines", "Los Jardines de El Valle"],
+    "description": "Zona residencial del suroeste de Caracas, articulada por la estación Los Jardines de la Línea 3 del Metro y por paradas de camionetas hacia el centro.",
+    "accessNote": "Usa la salida de la estación más cercana a tu calle y confirma con los vecinos el punto de abordaje vigente antes de salir.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/2363916680",
+      "checkedAt": "2026-12-12",
+      "note": "Ubicación de la estación contrastada con OpenStreetMap; los accesos peatonales son aproximados."
+    }
+  },
+  {
+    "id": "las-mayas",
+    "name": "Las Mayas",
+    "kind": "barrio",
+    "coords": [10.4310839, -66.9247059],
+    "aliases": ["Barrio Las Mayas", "Las Mayas de Caracas", "Km 12"],
+    "description": "Sector popular del suroeste caraqueño con servicios de camionetas que conectan hacia Coche, Plaza Venezuela y el centro de la ciudad. La parada de referencia queda sobre la vía principal del sector.",
+    "accessNote": "La parada principal se ubica sobre la calle de mayor circulación. Pregunta en el abasto o al conductor por el punto activo de cada línea, porque las camionetas pueden moverse unos metros.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/2427149347",
+      "checkedAt": "2026-12-12",
+      "note": "Parada principal contrastada con OpenStreetMap; la operación y el punto exacto deben confirmarse con residentes."
+    }
+  },
+  {
+    "id": "coche",
+    "name": "Coche",
+    "kind": "estacion_metro",
+    "coords": [10.4578, -66.9258],
+    "aliases": ["Metro Coche", "Estación Coche", "Coche Centro"],
+    "description": "Nodo del suroeste de Caracas con estación de la Línea 3, paradas de camionetas y conexión hacia Las Mayas y el centro.",
+    "accessNote": "Las paradas informales cambian de acera con frecuencia; revisa el letrero del parabrisas antes de abordar.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Pertenencia a la Línea 3 contrastada con un listado público de estaciones; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "el-valle",
+    "name": "El Valle",
+    "kind": "estacion_metro",
+    "coords": [10.4638, -66.9105],
+    "aliases": ["Metro El Valle", "Estación El Valle", "El Valle Centro"],
+    "description": "Zona residencial y comercial del suroeste de Caracas servida por la Línea 3 del Metro y por rutas alimentadoras.",
+    "accessNote": "Accede por los pasillos de la estación y evita cruzar la avenida fuera de los pasos señalados.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la Línea 3; ubicación exacta pendiente de verificación comunitaria."
+    }
+  },
+  {
+    "id": "plaza-venezuela",
+    "name": "Plaza Venezuela",
+    "kind": "estacion_metro",
+    "coords": [10.49582, -66.88152],
+    "aliases": ["Metro Plaza Venezuela", "Plaza Venezuela Este", "Estación Plaza Venezuela"],
+    "description": "Estación de intercambio entre las líneas 1 y 3 del Metro, rodeada de universidades, comercios y paradas de Metrobús.",
+    "accessNote": "Es una estación grande: ubica primero la salida que necesitas y calcula entre cinco y diez minutos para hacer el transbordo.",
+    "dataQuality": {
+      "status": "verificado",
+      "sourceUrl": "https://mapcarta.com/es/W993329907",
+      "checkedAt": "2026-12-12",
+      "note": "Coordenadas de la estación y conexión entre líneas contrastadas con OpenStreetMap."
+    }
+  },
+  {
+    "id": "la-candelaria",
+    "name": "CC La Candelaria",
+    "kind": "punto_de_interes",
+    "coords": [10.50438, -66.90467],
+    "aliases": ["Candelaria Center", "Centro Comercial Candelaria Center", "CC La Candelaria", "Av. Este 0"],
+    "description": "Centro comercial en la avenida Este 0, entre la esquina de La Cruz y Alcabala, en la parroquia La Candelaria.",
+    "accessNote": "La entrada principal da hacia la avenida Este 0. Si vienes del Metro, camina por la acera sombreada y cruza solo por las esquinas.",
+    "dataQuality": {
+      "status": "verificado",
+      "sourceUrl": "https://www.candelariacenter.com/",
+      "checkedAt": "2026-12-12",
+      "note": "Dirección publicada por el centro comercial y coordenadas contrastadas con OpenStreetMap."
+    }
+  },
+  {
+    "id": "capitolio",
+    "name": "Capitolio",
+    "kind": "estacion_metro",
+    "coords": [10.5048974, -66.9176005],
+    "aliases": ["Metro Capitolio", "Plaza Capitolio", "Capitolio Centro"],
+    "description": "Estación de la Línea 1 cerca del Palacio Federal Legislativo, con paradas de camionetas suburbanas hacia el litoral central.",
+    "accessNote": "Las camionetas hacia La Guaira y Catia La Mar salen en los alrededores de la estación; pregunta por la parada activa antes de pagar.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/3594801542",
+      "checkedAt": "2026-12-12",
+      "note": "Zona y estación identificadas en fuentes abiertas; parada suburbana marcada como comunitaria."
+    }
+  },
+  {
+    "id": "el-silencio",
+    "name": "El Silencio",
+    "kind": "estacion_metro",
+    "coords": [10.5060348, -66.9188129],
+    "aliases": ["Metro El Silencio", "Plaza El Silencio", "Avenida Baralt"],
+    "description": "Estación de la Línea 1 y área de salidas suburbanas hacia el litoral, cerca de la avenida Baralt y el centro histórico.",
+    "accessNote": "Sal hacia la avenida Baralt y verifica el destino en el parabrisas; algunas unidades cargan pasajeros solo cuando están casi llenas.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/3506370482",
+      "checkedAt": "2026-12-12",
+      "note": "Ubicación de la estación contrastada; puntos de salida suburbana requieren validación de campo."
+    }
+  },
+  {
+    "id": "gato-negro",
+    "name": "Gato Negro",
+    "kind": "estacion_metro",
+    "coords": [10.5156721, -66.9393814],
+    "aliases": ["Metro Gato Negro", "Estación Gato Negro", "Gato Negro Metrobús", "Salida oeste Gato Negro"],
+    "description": "Estación de la Línea 1 en el oeste de Caracas y puerta de entrada a servicios hacia Catia La Mar y La Guaira.",
+    "accessNote": "La parada del Metrobús 531 y las camionetas suburbanas ocupan puntos distintos cerca de la autopista; no todas cargan en la misma acera.",
+    "dataQuality": {
+      "status": "verificado",
+      "sourceUrl": "https://www.openstreetmap.org/node/9177140687",
+      "checkedAt": "2026-12-12",
+      "note": "Zona y estación contrastadas con OpenStreetMap; distribución de paradas marcada como referencial."
+    }
+  },
+  {
+    "id": "catia-la-mar",
+    "name": "Catia La Mar",
+    "kind": "municipio",
+    "coords": [10.6005, -67.015],
+    "aliases": ["Catia La Mar Centro", "Plaza Mayor", "Terminal La Zorra", "La Guaira"],
+    "description": "Ciudad costera del estado La Guaira conectada con Caracas por Metrobús y por camionetas suburbanas desde el oeste y el centro. La referencia central es la Plaza Mayor, con continuidad hacia Playa Verde, la avenida Atlántida y La Soublette.",
+    "accessNote": "La ciudad es extensa: confirma si tu destino queda cerca de la plaza, la avenida principal o el terminal antes de elegir la parada. No todas las unidades recorren el mismo tramo costero.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Catia%20La%20Mar#map=13/10.6005/-67.015",
+      "checkedAt": "2026-12-12",
+      "note": "Centro urbano de referencia contrastado con OpenStreetMap; distritos y paradas requieren validación de campo."
+    }
+  },
+  {
+    "id": "catia-la-mar-playa-verde",
+    "name": "Catia La Mar - Playa Verde",
+    "kind": "urbanizacion",
+    "coords": [10.6087553, -66.9988246],
+    "aliases": ["Playa Verde", "Parada Playa Verde", "Avenida Playa Verde"],
+    "description": "Sector costero de Catia La Mar ubicado al este del centro, sobre el corredor que conecta Plaza Mayor con La Guaira.",
+    "accessNote": "La parada está sobre la avenida principal; camina hacia el lado de la playa y confirma si la unidad sigue a Plaza Mayor o a La Guaira.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/5429356770",
+      "checkedAt": "2026-12-12",
+      "note": "Punto de referencia contrastado con OpenStreetMap; la acera de abordaje debe confirmarse en sitio."
+    }
+  },
+  {
+    "id": "catia-la-mar-av-atlantida",
+    "name": "Catia La Mar - Av. Atlántida",
+    "kind": "urbanizacion",
+    "coords": [10.6054291, -67.0315935],
+    "aliases": ["Avenida Atlántida", "Av. Atlántida", "Catia La Mar oeste"],
+    "description": "Eje comercial y residencial del oeste de Catia La Mar, usado por unidades que continúan hacia La Soublette y el terminal.",
+    "accessNote": "Ubica la parada sobre la acera del sentido de circulación y pregunta si el conductor dobla hacia La Soublette o continúa por la avenida.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/way/79292352",
+      "checkedAt": "2026-12-12",
+      "note": "Trazado de la avenida contrastado con OpenStreetMap; el punto exacto de carga es referencial."
+    }
+  },
+  {
+    "id": "catia-la-mar-la-soublette",
+    "name": "Catia La Mar - La Soublette",
+    "kind": "urbanizacion",
+    "coords": [10.5947212, -67.0389763],
+    "aliases": ["La Soublette", "Calle Páez", "Sector La Soublette"],
+    "description": "Sector próximo al terminal de Catia La Mar, con movimiento comercial y paradas de camionetas y busetas locales.",
+    "accessNote": "Baja del lado del comercio y camina hacia el cruce de La Soublette; confirma con el conductor la ruta hacia el terminal o la plaza.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/way/79292553",
+      "checkedAt": "2026-12-12",
+      "note": "Calle Páez y La Soublette identificadas en OpenStreetMap; la parada exacta debe validarse en campo."
+    }
+  },
+  {
+    "id": "la-guaira",
+    "name": "La Guaira",
+    "kind": "municipio",
+    "coords": [10.6011, -66.9327],
+    "aliases": ["La Guaira Centro", "Casco Histórico de La Guaira", "Litoral Central"],
+    "description": "Capital del estado La Guaira, con conexión suburbana desde Caracas por la carretera y el litoral.",
+    "accessNote": "El casco histórico está separado del terminal; verifica si la unidad continúa hasta La Guaira o solo llega a Catia La Mar.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Ubicación municipal aproximada; los servicios desde Caracas deben confirmarse con el operador."
+    }
+  },
+  {
+    "id": "chacaito",
+    "name": "Chacaíto",
+    "kind": "estacion_metro",
+    "coords": [10.4909905, -66.8683538],
+    "aliases": ["Metro Chacaíto", "Chacaíto Este", "Estación Chacaíto"],
+    "description": "Estación de la Línea 1 en el eje este de Caracas, cerca de comercios, oficinas y conexiones de Metrobús.",
+    "accessNote": "Usa las salidas hacia la avenida principal y confirma la ruta antes de subir a cualquier buseta.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/3655087088",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la red del Metro; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "petare",
+    "name": "Petare",
+    "kind": "estacion_metro",
+    "coords": [10.4777, -66.81],
+    "aliases": ["Metro Petare", "Petare Centro", "Estación Petare", "Petare Norte"],
+    "description": "Estación de la Línea 1 en el municipio Sucre, junto a uno de los nodos de transporte más concurridos del área metropolitana.",
+    "accessNote": "El entorno es muy transitado. Mantén tus pertenencias a la vista y usa las salidas señalizadas para llegar a la parada correcta.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://mapcarta.com/W278142132",
+      "checkedAt": "2026-12-12",
+      "note": "Zona de Petare identificada con OpenStreetMap; coordenadas de la estación son aproximadas."
+    }
+  },
+  {
+    "id": "ciudad-universitaria",
+    "name": "Ciudad Universitaria",
+    "kind": "estacion_metro",
+    "coords": [10.4905, -66.8905],
+    "aliases": ["Metro Ciudad Universitaria", "UCV", "Ciudad Universitaria de Caracas"],
+    "description": "Estación de la Línea 3 junto al campus de la Universidad Central de Venezuela.",
+    "accessNote": "Sigue las salidas hacia la universidad o hacia la avenida principal según el destino dentro del campus.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la Línea 3; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "los-simbolos",
+    "name": "Los Símbolos",
+    "kind": "estacion_metro",
+    "coords": [10.488, -66.897],
+    "aliases": ["Metro Los Símbolos", "Los Símbolos Centro"],
+    "description": "Estación de la Línea 3 entre Ciudad Universitaria y La Bandera, en el suroeste de Caracas.",
+    "accessNote": "La estación tiene accesos a ambos lados de la avenida; elige el que corresponda a tu sentido de viaje.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la Línea 3; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "la-bandera",
+    "name": "La Bandera",
+    "kind": "estacion_metro",
+    "coords": [10.4748, -66.9033],
+    "aliases": ["Metro La Bandera", "Terminal La Bandera", "La Bandera Centro"],
+    "description": "Estación de la Línea 3 y terminal de autobuses intermunicipales del suroeste caraqueño.",
+    "accessNote": "El terminal y la estación tienen varios niveles y salidas. Pregunta por la salida hacia tu parada antes de bajar.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la Línea 3; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "mercado",
+    "name": "Mercado",
+    "kind": "estacion_metro",
+    "coords": [10.4525, -66.9345],
+    "aliases": ["Metro Mercado", "Mercado de Coche", "Mercado Mayorista"],
+    "description": "Estación de la Línea 3 junto al mercado mayorista de Coche y a una zona de alto movimiento comercial.",
+    "accessNote": "El área es concurrida y puede tener cierres peatonales temporales; sigue las indicaciones del personal de estación.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la Línea 3; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "la-rinconada",
+    "name": "La Rinconada",
+    "kind": "estacion_metro",
+    "coords": [10.4395, -66.946],
+    "aliases": ["Metro La Rinconada", "Estación La Rinconada", "Hipódromo La Rinconada"],
+    "description": "Terminal occidental de la Línea 3 y conexión con el sistema ferroviario y autobuses del sur de Caracas.",
+    "accessNote": "Es un nodo de intercambio grande. Reserva tiempo para caminar entre el Metro, el ferrocarril y las paradas de superficie.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada como terminal de la Línea 3; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "propatria",
+    "name": "Propatria",
+    "kind": "estacion_metro",
+    "coords": [10.505, -66.956],
+    "aliases": ["Metro Propatria", "Propatria Centro"],
+    "description": "Estación occidental de la Línea 1 en el municipio Libertador.",
+    "accessNote": "Usa la salida más cercana a la avenida principal y confirma el sentido del tren antes de abordar.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "agua-salud",
+    "name": "Agua Salud",
+    "kind": "estacion_metro",
+    "coords": [10.511, -66.944],
+    "aliases": ["Metro Agua Salud", "Agua Salud Centro"],
+    "description": "Estación de la Línea 1 entre Propatria, Catia y Gato Negro.",
+    "accessNote": "La estación se encuentra en una zona de mucho tránsito peatonal; utiliza los cruces señalizados.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "catia",
+    "name": "Catia",
+    "kind": "estacion_metro",
+    "coords": [10.513, -66.94],
+    "aliases": ["Metro Catia", "Catia Centro", "Catia La Mar no"],
+    "description": "Estación de la Línea 1 en el oeste de Caracas, distinta de la ciudad costera Catia La Mar.",
+    "accessNote": "No confundas Catia con Catia La Mar: la primera está en Caracas y la segunda en el estado La Guaira.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "la-hoyada",
+    "name": "La Hoyada",
+    "kind": "estacion_metro",
+    "coords": [10.5033702, -66.910527],
+    "aliases": ["Metro La Hoyada", "La Hoyada Centro"],
+    "description": "Estación céntrica de la Línea 1 cercana a oficinas públicas y comercios del casco central.",
+    "accessNote": "Las salidas conducen a calles con mucho tráfico; identifica la esquina correcta antes de subir a la superficie.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/2055473614",
+      "note": "Ubicación de la estación contrastada con OpenStreetMap; accesos peatonales aproximados."
+    }
+  },
+  {
+    "id": "parque-carabobo",
+    "name": "Parque Carabobo",
+    "kind": "estacion_metro",
+    "coords": [10.5023442, -66.9054419],
+    "aliases": ["Metro Parque Carabobo", "Parque Carabobo", "La Candelaria Metro"],
+    "description": "Estación de la Línea 1 en el centro-este, cerca de La Candelaria y de la avenida Este 0.",
+    "accessNote": "Es la estación más cercana al CC La Candelaria. Sal hacia la avenida Este y camina hacia el este hasta la entrada del centro comercial.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/2389854086",
+      "note": "Ubicación de la estación contrastada con OpenStreetMap; la cercanía al centro comercial es aproximada."
+    }
+  },
+  {
+    "id": "bellas-artes",
+    "name": "Bellas Artes",
+    "kind": "estacion_metro",
+    "coords": [10.5016, -66.8975],
+    "aliases": ["Metro Bellas Artes", "Bellas Artes Centro"],
+    "description": "Estación de la Línea 1 junto a museos y espacios culturales del centro de Caracas.",
+    "accessNote": "La salida hacia los museos puede cerrar temprano; usa la salida principal si viajas de noche.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "colegio-ingenieros",
+    "name": "Colegio de Ingenieros",
+    "kind": "estacion_metro",
+    "coords": [10.4994, -66.8888],
+    "aliases": ["Metro Colegio de Ingenieros", "CIV", "Colegio de Ingenieros de Venezuela"],
+    "description": "Estación de la Línea 1 entre Bellas Artes y Plaza Venezuela.",
+    "accessNote": "Usa la salida más cercana a tu destino y evita cruzar la avenida fuera de las esquinas.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "sabana-grande",
+    "name": "Sabana Grande",
+    "kind": "estacion_metro",
+    "coords": [10.4965, -66.8755],
+    "aliases": ["Metro Sabana Grande", "Sabana Grande Boulevard"],
+    "description": "Estación de la Línea 1 junto al bulevar de Sabana Grande y a una densa red de comercios.",
+    "accessNote": "El bulevar es peatonal en varios tramos; ubica la salida según la calle transversal que buscas.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "chacao",
+    "name": "Chacao",
+    "kind": "estacion_metro",
+    "coords": [10.4962, -66.8575],
+    "aliases": ["Metro Chacao", "Chacao Centro", "Plaza Chacao"],
+    "description": "Estación de la Línea 1 en el municipio Chacao, cerca de la plaza y de oficinas del eje este.",
+    "accessNote": "La estación tiene accesos a ambos lados de la avenida; elige el más cercano a la calle de tu destino.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "altamira",
+    "name": "Altamira",
+    "kind": "estacion_metro",
+    "coords": [10.4962, -66.848],
+    "aliases": ["Metro Altamira", "Altamira Centro", "Plaza Altamira"],
+    "description": "Estación de la Línea 1 en Altamira, cerca de la plaza y del acceso a la zona de Los Palos Grandes.",
+    "accessNote": "La salida hacia la plaza es la referencia más clara; desde allí puedes orientarte hacia las calles laterales.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "los-dos-caminos",
+    "name": "Los Dos Caminos",
+    "kind": "estacion_metro",
+    "coords": [10.4919, -66.8395],
+    "aliases": ["Metro Los Dos Caminos", "Los Dos Caminos Centro"],
+    "description": "Estación de la Línea 1 en el este de Caracas, cerca de comercios y de la avenida Francisco de Miranda.",
+    "accessNote": "Usa la salida hacia la avenida principal y confirma si tu destino queda del lado norte o sur.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "los-cortijos",
+    "name": "Los Cortijos",
+    "kind": "estacion_metro",
+    "coords": [10.4868, -66.8281],
+    "aliases": ["Metro Los Cortijos", "Los Cortijos Centro"],
+    "description": "Estación de la Línea 1 entre Los Dos Caminos y La California.",
+    "accessNote": "La estación sirve a una zona residencial y comercial; identifica la salida antes de bajar.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "la-california",
+    "name": "La California",
+    "kind": "estacion_metro",
+    "coords": [10.4825, -66.817],
+    "aliases": ["Metro La California", "La California Norte", "La California Sur"],
+    "description": "Estación de la Línea 1 en Petare, cerca de la avenida Francisco de Miranda y de la carretera Petare–Santa Lucía.",
+    "accessNote": "La estación tiene salidas hacia ambos lados de la autopista; elige la que corresponda a tu destino.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "palo-verde",
+    "name": "Palo Verde",
+    "kind": "estacion_metro",
+    "coords": [10.4755, -66.7985],
+    "aliases": ["Metro Palo Verde", "Terminal Palo Verde"],
+    "description": "Terminal oriental de la Línea 1, con conexión al sistema de transporte superficial de Petare y Miranda.",
+    "accessNote": "El terminal de superficie tiene varias paradas; verifica el letrero antes de abordar y conserva tiempo para el transbordo.",
+    "dataQuality": {
+      "status": "referencial",
+      "note": "Estación conocida de la Línea 1; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "baruta",
+    "name": "Baruta",
+    "kind": "municipio",
+    "coords": [10.4350067, -66.8734682],
+    "aliases": ["Baruta Centro", "Municipio Baruta", "Pueblo de Baruta"],
+    "description": "Cabecera del municipio Baruta, en el sureste de Caracas, con comercios, oficinas y paradas de camionetas que enlazan con Plaza Venezuela y el valle de El Hatillo.",
+    "accessNote": "El punto de referencia es el centro histórico y comercial de Baruta. Confirma con el conductor si la unidad sigue hasta El Hatillo o termina antes del pueblo.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Baruta%2C%20Miranda",
+      "checkedAt": "2026-12-12",
+      "note": "Centro urbano localizado con OpenStreetMap; paradas y frecuencia requieren validación comunitaria."
+    }
+  },
+  {
+    "id": "el-hatillo",
+    "name": "El Hatillo",
+    "kind": "municipio",
+    "coords": [10.4245977, -66.8260652],
+    "aliases": ["Pueblo de El Hatillo", "Municipio El Hatillo", "El Hatillo Centro"],
+    "description": "Pueblo colonial del sureste de Caracas, rodeado de urbanizaciones y conectado con Baruta y Plaza Venezuela por servicios de camionetas y busetas.",
+    "accessNote": "La parada de referencia queda cerca del casco del pueblo. Pregunta si la unidad sube hasta la plaza o deja pasajeros en la carretera principal.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=El%20Hatillo%2C%20Miranda",
+      "checkedAt": "2026-12-12",
+      "note": "Casco del pueblo contrastado con OpenStreetMap; el punto de descenso debe confirmarse en sitio."
+    }
+  },
+  {
+    "id": "caricuao",
+    "name": "Caricuao",
+    "kind": "estacion_metro",
+    "coords": [10.4347956, -66.981246],
+    "aliases": ["Metro Caricuao", "Caricuao Centro", "Estación Caricuao"],
+    "description": "Sector del oeste de Caracas con estación de la Línea 2 del Metro y paradas de camionetas que conectan con La Vega, Antímano y los corredores centrales.",
+    "accessNote": "La estación y las paradas superficiales no están todas en el mismo frente. Identifica la salida hacia tu destino antes de cruzar la avenida.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Caricuao%20metro%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Estación y sector localizados con OpenStreetMap; la combinación superficial es referencial."
+    }
+  },
+  {
+    "id": "antimano",
+    "name": "Antímano",
+    "kind": "estacion_metro",
+    "coords": [10.4655158, -66.9786238],
+    "aliases": ["Metro Antímano", "Antímano Centro", "Estación Antímano"],
+    "description": "Zona del suroeste de Caracas con estación de la Línea 2 del Metro y un corredor de camionetas hacia La Vega, Caricuao y el centro.",
+    "accessNote": "Usa la salida señalizada hacia la avenida principal. Las camionetas pueden cargar en la acera opuesta a la estación, así que confirma el sentido antes de subir.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Ant%C3%ADmano%20metro%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Estación de referencia localizada con OpenStreetMap; faltan horarios y puntos exactos validados."
+    }
+  },
+  {
+    "id": "la-vega",
+    "name": "La Vega",
+    "kind": "barrio",
+    "coords": [10.4741863, -66.9474232],
+    "aliases": ["La Vega Centro", "Parroquia La Vega", "La Vega de Caracas"],
+    "description": "Parroquia del suroeste caraqueño con una red intensa de camionetas y busetas que enlazan el sector con Plaza Venezuela, Antímano y Caricuao.",
+    "accessNote": "La oferta de transporte se reparte entre varias calles. Busca el letrero del parabrisas y pregunta por la unidad que mejor conecte con tu destino.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=La%20Vega%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Parroquia y punto de referencia localizados con OpenStreetMap; las paradas son comunitarias."
+    }
+  },
+  {
+    "id": "san-martin",
+    "name": "San Martín",
+    "kind": "urbanizacion",
+    "coords": [10.4967249, -66.9290212],
+    "aliases": ["Avenida San Martín", "San Martín Centro", "Urb. San Martín"],
+    "description": "Urbanización del oeste del centro de Caracas, atravesada por la avenida San Martín y conectada con Capitolio, La Hoyada y el eje de Fuerzas Armadas.",
+    "accessNote": "Ubica la parada sobre la avenida San Martín, en la acera del sentido de tu viaje. Algunas unidades no entran a las calles laterales.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=San%20Mart%C3%ADn%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Urbanización localizada con OpenStreetMap; el punto exacto de abordaje debe verificarse en calle."
+    }
+  },
+  {
+    "id": "av-victoria",
+    "name": "Av. Victoria",
+    "kind": "punto_de_interes",
+    "coords": [10.4860755, -66.9093399],
+    "aliases": ["Avenida Victoria", "CC Victoria Plaza", "Victoria Plaza"],
+    "description": "Eje comercial y residencial del oeste caraqueño cercano a El Valle, con paradas de camionetas que conectan con Plaza Venezuela y otros sectores del suroeste.",
+    "accessNote": "Toma como referencia el centro comercial Victoria Plaza. Confirma con el conductor si la unidad pasa por la avenida Victoria o toma una calle paralela.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Centro%20Comercial%20Victoria%20Plaza%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Punto de referencia comercial localizado con OpenStreetMap; paradas y recorrido son aproximados."
+    }
+  },
+  {
+    "id": "fuerzas-armadas",
+    "name": "Fuerzas Armadas",
+    "kind": "punto_de_interes",
+    "coords": [10.5106454, -66.908149],
+    "aliases": ["Avenida Fuerzas Armadas", "Av. Fuerzas Armadas", "Fuerzas Armadas Este"],
+    "description": "Corredor de la avenida Fuerzas Armadas al norte del centro de Caracas, con servicios de superficie que enlazan San Martín, Capitolio y sectores residenciales del norte.",
+    "accessNote": "La avenida es amplia y las paradas se distribuyen por tramos. Usa la acera correcta y confirma con el conductor la bajada más cercana a tu destino.",
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Avenida%20Fuerzas%20Armadas%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Avenida localizada con OpenStreetMap; la cobertura de camionetas requiere validación de campo."
+    }
+  }
+]

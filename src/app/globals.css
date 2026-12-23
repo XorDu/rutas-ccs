@@ -1,0 +1,196 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --map-surface: #ece9df;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #f7f4ec;
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(45, 122, 79, 0.09), transparent 34rem),
+    radial-gradient(circle at 88% 6%, rgba(245, 166, 35, 0.12), transparent 30rem);
+  color: #17211b;
+}
+
+a,
+button,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #ffd45e;
+  color: #17211b;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.focus-ring {
+  @apply outline-none ring-offset-2 ring-offset-paper transition focus-visible:ring-2 focus-visible:ring-leaf-500;
+}
+
+.card-surface {
+  @apply rounded-3xl border border-ink/10 bg-white/90 shadow-card backdrop-blur-sm;
+}
+
+.subtle-grid {
+  background-image:
+    linear-gradient(rgba(23, 33, 27, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 33, 27, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.leaflet-container {
+  background: var(--map-surface);
+  font-family: inherit;
+  z-index: 0;
+}
+
+.leaflet-container a {
+  color: #1d5035;
+}
+
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.84) !important;
+  color: #4b554f !important;
+  font-size: 10px !important;
+}
+
+.map-start-pin,
+.map-end-pin,
+.map-board-pin,
+.map-alight-pin,
+.map-contributor-pin,
+.map-pulse-pin,
+.map-stop-pin {
+  display: grid;
+  place-items: center;
+  border-radius: 9999px;
+  font-weight: 800;
+  box-shadow: 0 8px 22px -8px rgba(23, 33, 27, 0.7);
+}
+
+.map-start-pin,
+.map-end-pin,
+.map-board-pin,
+.map-alight-pin {
+  width: 34px;
+  height: 34px;
+  border: 3px solid white;
+  color: white;
+  font-size: 13px;
+}
+
+.map-start-pin {
+  background: #2d7a4f;
+}
+
+.map-end-pin {
+  background: #d98613;
+}
+
+.map-board-pin {
+  background: #2d7a4f;
+}
+
+.map-alight-pin {
+  background: #d98613;
+}
+
+.map-contributor-pin {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 3px solid white;
+  border-radius: 9999px;
+  background: #17211b;
+  color: white;
+  font-size: 12px;
+  font-weight: 900;
+  box-shadow: 0 8px 22px -8px rgba(23, 33, 27, 0.7);
+}
+
+.map-contributor-pin.is-selected {
+  background: #f5a623;
+  color: #17211b;
+  transform: scale(1.16);
+  box-shadow:
+    0 0 0 4px rgba(245, 166, 35, 0.24),
+    0 8px 22px -8px rgba(23, 33, 27, 0.7);
+}
+
+.map-stop-pin {
+  width: 18px;
+  height: 18px;
+  border: 3px solid white;
+  background: #17211b;
+}
+
+.map-pulse-pin {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  border: 3px solid white;
+  background: #2d7a4f;
+}
+
+.map-pulse-pin::after {
+  content: "";
+  position: absolute;
+  inset: -10px;
+  border: 3px solid rgba(45, 122, 79, 0.52);
+  border-radius: 9999px;
+  animation: mapPulse 1.8s ease-out infinite;
+}
+
+@keyframes mapPulse {
+  0% {
+    transform: scale(0.65);
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+.journey-line {
+  height: 3px;
+  border-radius: 9999px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}

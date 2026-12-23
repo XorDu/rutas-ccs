@@ -1,0 +1,1063 @@
+[
+  {
+    "id": "metro-propatria",
+    "name": "Metro Propatria",
+    "zoneId": "propatria",
+    "coords": [
+      10.505,
+      -66.956
+    ],
+    "exactSpotDescription": "Acceso principal de la estación Propatria, sobre la avenida principal. Entra por la boca más cercana a tu acera y confirma el sentido del tren antes de bajar al andén.",
+    "referenceSign": "METRO LÍNEA 1 - PROPATRIA",
+    "landmarkImage": {
+      "caption": "Boca principal del Metro Propatria, referencial."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la red del Metro; el acceso exacto debe confirmarse en sitio."
+    }
+  },
+  {
+    "id": "metro-agua-salud",
+    "name": "Metro Agua Salud",
+    "zoneId": "agua-salud",
+    "coords": [
+      10.511,
+      -66.944
+    ],
+    "exactSpotDescription": "Boca de la estación Agua Salud hacia la avenida principal. Usa el paso peatonal señalizado y revisa la cartelera de la línea antes de entrar.",
+    "referenceSign": "METRO LÍNEA 1 - AGUA SALUD",
+    "landmarkImage": {
+      "caption": "Entorno de la estación Agua Salud, referencia aproximada."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Acceso referencial; puede cambiar la boca abierta según la hora."
+    }
+  },
+  {
+    "id": "metro-catia",
+    "name": "Metro Catia",
+    "zoneId": "catia",
+    "coords": [
+      10.513,
+      -66.94
+    ],
+    "exactSpotDescription": "Acceso de la estación Catia sobre la avenida principal. No confundas esta estación con Catia La Mar, que queda en el litoral.",
+    "referenceSign": "METRO LÍNEA 1 - CATIA",
+    "landmarkImage": {
+      "caption": "Boca del Metro Catia en el oeste caraqueño."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; coordenadas aproximadas para orientación."
+    }
+  },
+  {
+    "id": "metro-gato-negro",
+    "name": "Metro Gato Negro",
+    "zoneId": "gato-negro",
+    "coords": [
+      10.5156721,
+      -66.9393814
+    ],
+    "exactSpotDescription": "Boca oeste de la estación Gato Negro, del lado de la autopista. Al salir, ubica primero el letrero del Metrobús y luego las camionetas que cargan unos metros más abajo.",
+    "referenceSign": "METRO LÍNEA 1 - GATO NEGRO",
+    "landmarkImage": {
+      "caption": "Salida oeste del Metro Gato Negro hacia la autopista. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/EstacionGatoNegro2004-6-13.jpg",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "verificado",
+      "checkedAt": "2026-12-12",
+      "note": "Estación contrastada con OpenStreetMap; la organización de las paradas de superficie es referencial."
+    }
+  },
+  {
+    "id": "metro-capitolio",
+    "name": "Metro Capitolio",
+    "zoneId": "capitolio",
+    "coords": [
+      10.5048974,
+      -66.9176005
+    ],
+    "exactSpotDescription": "Acceso de la estación Capitolio cerca del Palacio Federal Legislativo. Para el litoral, sal hacia la avenida y pregunta por la parada suburbana activa.",
+    "referenceSign": "METRO LÍNEA 1 - CAPITOLIO",
+    "landmarkImage": {
+      "caption": "Entorno del Metro Capitolio y el centro histórico. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Capitolio_station.JPG/960px-Capitolio_station.JPG",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada; accesos y paradas vecinas son referenciales."
+    }
+  },
+  {
+    "id": "metro-la-hoyada",
+    "name": "Metro La Hoyada",
+    "zoneId": "la-hoyada",
+    "coords": [
+      10.5033702,
+      -66.910527
+    ],
+    "exactSpotDescription": "Boca de la estación La Hoyada hacia la avenida principal. Identifica la esquina y el nombre de la calle antes de subir a la superficie.",
+    "referenceSign": "METRO LÍNEA 1 - LA HOYADA",
+    "landmarkImage": {
+      "caption": "Acceso principal del Metro La Hoyada, referencia."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; el acceso exacto depende de la boca abierta."
+    }
+  },
+  {
+    "id": "metro-parque-carabobo",
+    "name": "Metro Parque Carabobo",
+    "zoneId": "parque-carabobo",
+    "coords": [
+      10.5023442,
+      -66.9054419
+    ],
+    "exactSpotDescription": "Salida de Parque Carabobo hacia la avenida Este. Desde allí camina hacia el este hasta la entrada del CC La Candelaria, sin cruzar fuera de las esquinas.",
+    "referenceSign": "METRO LÍNEA 1 - PARQUE CARABOBO",
+    "landmarkImage": {
+      "caption": "Salida de Parque Carabobo hacia la avenida Este 0."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "La estación es la referencia más cercana al centro comercial; la salida exacta debe confirmarse."
+    }
+  },
+  {
+    "id": "metro-bellas-artes",
+    "name": "Metro Bellas Artes",
+    "zoneId": "bellas-artes",
+    "coords": [
+      10.5016,
+      -66.8975
+    ],
+    "exactSpotDescription": "Acceso de Bellas Artes hacia el eje cultural. Si viajas de noche, usa la salida principal y evita cruzar por zonas sin iluminación.",
+    "referenceSign": "METRO LÍNEA 1 - BELLAS ARTES",
+    "landmarkImage": {
+      "caption": "Entorno de Bellas Artes y los museos del centro."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "metro-colegio-ingenieros",
+    "name": "Metro Colegio de Ingenieros",
+    "zoneId": "colegio-ingenieros",
+    "coords": [
+      10.4994,
+      -66.8888
+    ],
+    "exactSpotDescription": "Boca de la estación Colegio de Ingenieros sobre la avenida principal. Cruza por las esquinas y confirma la salida que corresponde a tu destino.",
+    "referenceSign": "METRO LÍNEA 1 - COLEGIO DE INGENIEROS",
+    "landmarkImage": {
+      "caption": "Acceso referencial del Metro Colegio de Ingenieros."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; acceso pendiente de verificación comunitaria."
+    }
+  },
+  {
+    "id": "metro-plaza-venezuela",
+    "name": "Metro Plaza Venezuela",
+    "zoneId": "plaza-venezuela",
+    "coords": [
+      10.4958021,
+      -66.8814847
+    ],
+    "exactSpotDescription": "Estación de intercambio de las líneas 1 y 3. Sigue las flechas del transbordo y reserva varios minutos para caminar entre andenes.",
+    "referenceSign": "METRO PLAZA VENEZUELA - L1 / L3",
+    "landmarkImage": {
+      "caption": "Estación Plaza Venezuela, intercambio entre Línea 1 y Línea 3. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Entrada_de_la_estaci%C3%B3n_del_Metro_Plaza_Venezuela..JPG/960px-Entrada_de_la_estaci%C3%B3n_del_Metro_Plaza_Venezuela..JPG",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "verificado",
+      "checkedAt": "2026-12-12",
+      "note": "Estación y conexión entre líneas contrastadas con OpenStreetMap."
+    }
+  },
+  {
+    "id": "metro-sabana-grande",
+    "name": "Metro Sabana Grande",
+    "zoneId": "sabana-grande",
+    "coords": [
+      10.4965,
+      -66.8755
+    ],
+    "exactSpotDescription": "Acceso de Sabana Grande hacia el bulevar. Ubica la calle transversal más cercana a tu destino antes de salir de la estación.",
+    "referenceSign": "METRO LÍNEA 1 - SABANA GRANDE",
+    "landmarkImage": {
+      "caption": "Boca del Metro Sabana Grande hacia el bulevar."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; la salida recomendada depende del destino peatonal."
+    }
+  },
+  {
+    "id": "metro-chacaito",
+    "name": "Metro Chacaíto",
+    "zoneId": "chacaito",
+    "coords": [
+      10.4909905,
+      -66.8683538
+    ],
+    "exactSpotDescription": "Salida de Chacaíto hacia la avenida principal. Revisa el letrero de la ruta de superficie antes de subir a cualquier buseta.",
+    "referenceSign": "METRO LÍNEA 1 - CHACAÍTO",
+    "landmarkImage": {
+      "caption": "Entorno del Metro Chacaíto, eje este de Caracas. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/EstacionChacaito2004-6-20.jpg",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "metro-chacao",
+    "name": "Metro Chacao",
+    "zoneId": "chacao",
+    "coords": [
+      10.4962,
+      -66.8575
+    ],
+    "exactSpotDescription": "Boca de Chacao sobre la avenida principal. Elige la salida del lado de la plaza o de la calle de tu destino.",
+    "referenceSign": "METRO LÍNEA 1 - CHACAO",
+    "landmarkImage": {
+      "caption": "Estación Chacao y su entorno cercano a la plaza."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; accesos aproximados."
+    }
+  },
+  {
+    "id": "metro-altamira",
+    "name": "Metro Altamira",
+    "zoneId": "altamira",
+    "coords": [
+      10.4962,
+      -66.848
+    ],
+    "exactSpotDescription": "Salida de Altamira hacia la plaza. Desde la plaza puedes orientarte hacia las calles laterales y las paradas de superficie.",
+    "referenceSign": "METRO LÍNEA 1 - ALTAMIRA",
+    "landmarkImage": {
+      "caption": "Plaza Altamira como referencia de salida de la estación."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "metro-los-dos-caminos",
+    "name": "Metro Los Dos Caminos",
+    "zoneId": "los-dos-caminos",
+    "coords": [
+      10.4919,
+      -66.8395
+    ],
+    "exactSpotDescription": "Acceso de Los Dos Caminos hacia la avenida Francisco de Miranda. Confirma si tu destino queda del lado norte o sur de la avenida.",
+    "referenceSign": "METRO LÍNEA 1 - LOS DOS CAMINOS",
+    "landmarkImage": {
+      "caption": "Entorno del Metro Los Dos Caminos sobre la avenida principal."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; accesos aproximados."
+    }
+  },
+  {
+    "id": "metro-los-cortijos",
+    "name": "Metro Los Cortijos",
+    "zoneId": "los-cortijos",
+    "coords": [
+      10.4868,
+      -66.8281
+    ],
+    "exactSpotDescription": "Boca principal de Los Cortijos. Identifica la salida antes de bajar y cruza solo por los pasos señalizados.",
+    "referenceSign": "METRO LÍNEA 1 - LOS CORTIJOS",
+    "landmarkImage": {
+      "caption": "Acceso del Metro Los Cortijos, referencia aproximada."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "metro-la-california",
+    "name": "Metro La California",
+    "zoneId": "la-california",
+    "coords": [
+      10.4825,
+      -66.817
+    ],
+    "exactSpotDescription": "Salida de La California hacia la avenida principal. Elige el lado de la autopista que corresponde a tu destino antes de salir.",
+    "referenceSign": "METRO LÍNEA 1 - LA CALIFORNIA",
+    "landmarkImage": {
+      "caption": "Entorno de La California Norte y la avenida principal."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; salidas y coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "metro-petare",
+    "name": "Metro Petare",
+    "zoneId": "petare",
+    "coords": [
+      10.4777,
+      -66.81
+    ],
+    "exactSpotDescription": "Acceso de Petare hacia el nodo de transporte. Mantén tus pertenencias a la vista y usa las salidas señalizadas para llegar a la parada correcta.",
+    "referenceSign": "METRO LÍNEA 1 - PETARE",
+    "landmarkImage": {
+      "caption": "Entorno del Metro Petare, uno de los nodos más concurridos. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Petare_%28Caracas_metro%29.jpg",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Zona y estación identificadas; accesos aproximados."
+    }
+  },
+  {
+    "id": "metro-palo-verde",
+    "name": "Metro Palo Verde",
+    "zoneId": "palo-verde",
+    "coords": [
+      10.4755,
+      -66.7985
+    ],
+    "exactSpotDescription": "Terminal oriental de la Línea 1. Al salir, verifica el letrero de la parada de superficie antes de abordar cualquier unidad.",
+    "referenceSign": "METRO LÍNEA 1 - PALO VERDE",
+    "landmarkImage": {
+      "caption": "Acceso del Metro Palo Verde y su terminal de superficie."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; coordinación con paradas de superficie pendiente."
+    }
+  },
+  {
+    "id": "metro-ciudad-universitaria",
+    "name": "Metro Ciudad Universitaria",
+    "zoneId": "ciudad-universitaria",
+    "coords": [
+      10.4905,
+      -66.8905
+    ],
+    "exactSpotDescription": "Boca de Ciudad Universitaria hacia la UCV. Sigue la salida que indique el campus o la avenida principal según tu destino.",
+    "referenceSign": "METRO LÍNEA 3 - CIUDAD UNIVERSITARIA",
+    "landmarkImage": {
+      "caption": "Acceso del Metro Ciudad Universitaria junto a la UCV."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida de la Línea 3; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "metro-los-simbolos",
+    "name": "Metro Los Símbolos",
+    "zoneId": "los-simbolos",
+    "coords": [
+      10.488,
+      -66.897
+    ],
+    "exactSpotDescription": "Acceso de Los Símbolos sobre la avenida. Usa la boca del lado de tu destino para evitar cruces innecesarios.",
+    "referenceSign": "METRO LÍNEA 3 - LOS SÍMBOLOS",
+    "landmarkImage": {
+      "caption": "Entorno del Metro Los Símbolos en el suroeste caraqueño."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida de la Línea 3; coordenadas aproximadas."
+    }
+  },
+  {
+    "id": "metro-la-bandera",
+    "name": "Metro La Bandera",
+    "zoneId": "la-bandera",
+    "coords": [
+      10.4748,
+      -66.9033
+    ],
+    "exactSpotDescription": "Acceso de La Bandera hacia el terminal. Hay varios niveles y salidas; identifica el pasillo del terminal antes de bajar.",
+    "referenceSign": "METRO LÍNEA 3 - LA BANDERA",
+    "landmarkImage": {
+      "caption": "Estación La Bandera y su conexión con el terminal."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación y terminal identificados; rutas internas referenciales."
+    }
+  },
+  {
+    "id": "metro-el-valle",
+    "name": "Metro El Valle",
+    "zoneId": "el-valle",
+    "coords": [
+      10.4638,
+      -66.9105
+    ],
+    "exactSpotDescription": "Boca principal de El Valle sobre la avenida. Sigue la señalización de la estación y evita cruzar la avenida fuera de los pasos.",
+    "referenceSign": "METRO LÍNEA 3 - EL VALLE",
+    "landmarkImage": {
+      "caption": "Acceso del Metro El Valle, referencia aproximada. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/El_Valle_%28Caracas_metro%29.jpg/960px-El_Valle_%28Caracas_metro%29.jpg",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida de la Línea 3; acceso exacto pendiente."
+    }
+  },
+  {
+    "id": "metro-los-jardines",
+    "name": "Metro Los Jardines",
+    "zoneId": "los-jardines",
+    "coords": [
+      10.45896,
+      -66.91653
+    ],
+    "exactSpotDescription": "Boca de la estación Los Jardines del lado de la avenida principal. Al salir, ubica la parada de camionetas hacia el centro unos metros más adelante.",
+    "referenceSign": "METRO LÍNEA 3 - LOS JARDINES",
+    "landmarkImage": {
+      "caption": "Estación Los Jardines y su entorno residencial."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación contrastada con OpenStreetMap; accesos peatonales aproximados."
+    }
+  },
+  {
+    "id": "metro-coche",
+    "name": "Metro Coche",
+    "zoneId": "coche",
+    "coords": [
+      10.4578,
+      -66.9258
+    ],
+    "exactSpotDescription": "Salida de Coche hacia la avenida principal. Las paradas informales cambian de acera; revisa el letrero del parabrisas antes de abordar.",
+    "referenceSign": "METRO LÍNEA 3 - COCHE",
+    "landmarkImage": {
+      "caption": "Entorno del Metro Coche y sus paradas de superficie. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Estacion_Coche_L3_METRO_DE_CARACAS.JPG/960px-Estacion_Coche_L3_METRO_DE_CARACAS.JPG",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación identificada en la Línea 3; puntos de superficie referenciales."
+    }
+  },
+  {
+    "id": "metro-mercado",
+    "name": "Metro Mercado",
+    "zoneId": "mercado",
+    "coords": [
+      10.4525,
+      -66.9345
+    ],
+    "exactSpotDescription": "Boca de Mercado junto al mercado mayorista. El área puede estar congestionada; sigue las indicaciones del personal de estación.",
+    "referenceSign": "METRO LÍNEA 3 - MERCADO",
+    "landmarkImage": {
+      "caption": "Acceso del Metro Mercado y el entorno mayorista de Coche."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación conocida; accesos y flujos peatonales variables."
+    }
+  },
+  {
+    "id": "metro-la-rinconada",
+    "name": "Metro La Rinconada",
+    "zoneId": "la-rinconada",
+    "coords": [
+      10.4395,
+      -66.946
+    ],
+    "exactSpotDescription": "Terminal occidental de la Línea 3. Reserva tiempo para caminar entre el Metro, el ferrocarril y las paradas de superficie.",
+    "referenceSign": "METRO LÍNEA 3 - LA RINCONADA",
+    "landmarkImage": {
+      "caption": "Nodo de La Rinconada, Metro y terminal de superficie."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Estación terminal identificada; conexiones internas aproximadas."
+    }
+  },
+  {
+    "id": "los-jardines-parada-centro",
+    "name": "Parada Los Jardines hacia el centro",
+    "zoneId": "los-jardines",
+    "coords": [
+      10.4583,
+      -66.918
+    ],
+    "exactSpotDescription": "Acera de la avenida principal, unos metros al oeste de la salida del Metro Los Jardines. Las camionetas hacia el centro paran junto al muro pintado y cargan pasajeros de pie cuando hay demanda.",
+    "referenceSign": "LOS JARDINES - CENTRO / PLAZA VENEZUELA",
+    "landmarkImage": {
+      "caption": "Punto referencial de abordaje en Los Jardines hacia el centro."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Punto de abordaje comunitario; la acera y el horario pueden cambiar."
+    }
+  },
+  {
+    "id": "las-mayas-parada-principal",
+    "name": "Parada principal de Las Mayas",
+    "zoneId": "las-mayas",
+    "coords": [
+      10.4310839,
+      -66.9247059
+    ],
+    "exactSpotDescription": "Frente al abasto de la calle principal, donde las camionetas hacen la vuelta hacia Coche. Pregunta al conductor si la unidad va directo a Coche o continúa a Plaza Venezuela.",
+    "referenceSign": "LAS MAYAS - COCHE / PLAZA VENEZUELA",
+    "landmarkImage": {
+      "caption": "Referencia comunitaria de la parada principal de Las Mayas."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Ubicación barrial aproximada; requiere confirmación de residentes."
+    }
+  },
+  {
+    "id": "coche-parada-las-mayas",
+    "name": "Parada Coche hacia Las Mayas",
+    "zoneId": "coche",
+    "coords": [
+      10.4573,
+      -66.9265
+    ],
+    "exactSpotDescription": "Acera sur de la avenida, frente a la salida del Metro Coche. Las unidades hacia Las Mayas se reconocen por el letrero en el parabrisas y suelen esperar hasta llenar los puestos.",
+    "referenceSign": "LAS MAYAS / LOS JARDINES",
+    "landmarkImage": {
+      "caption": "Parada referencial de camionetas hacia Las Mayas en Coche."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Parada informal; puede moverse algunos metros según el tráfico."
+    }
+  },
+  {
+    "id": "coche-parada-centro",
+    "name": "Parada Coche hacia el centro",
+    "zoneId": "coche",
+    "coords": [
+      10.4576,
+      -66.9261
+    ],
+    "exactSpotDescription": "Punto de carga sobre la avenida principal de Coche, cerca de la estación. Verifica que el letrero diga Plaza Venezuela o Centro antes de subir.",
+    "referenceSign": "CENTRO - PLAZA VENEZUELA",
+    "landmarkImage": {
+      "caption": "Punto referencial de abordaje en Coche hacia Plaza Venezuela."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Punto comunitario; no hay cartel oficial de parada."
+    }
+  },
+  {
+    "id": "plaza-venezuela-parada-urbana",
+    "name": "Parada urbana Plaza Venezuela",
+    "zoneId": "plaza-venezuela",
+    "coords": [
+      10.4952,
+      -66.8831
+    ],
+    "exactSpotDescription": "Acera lateral de la avenida, a pocos pasos de la salida norte del Metro Plaza Venezuela. Pregunta por la unidad que baja por la avenida hasta La Candelaria o Capitolio.",
+    "referenceSign": "CENTRO / LA CANDELARIA / CAPITOLIO",
+    "landmarkImage": {
+      "caption": "Parada urbana referencial junto a Plaza Venezuela."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Zona de abordaje cambiante; confirma con el conductor antes de pagar."
+    }
+  },
+  {
+    "id": "la-hoyada-parada-lecuna",
+    "name": "Parada La Hoyada hacia La Candelaria",
+    "zoneId": "la-hoyada",
+    "coords": [
+      10.5058,
+      -66.9134
+    ],
+    "exactSpotDescription": "Acera de la avenida cerca de la salida del Metro La Hoyada. Las camionetas que van hacia el este dejan pasajeros cerca de la esquina de Alcabala; pide bajar en la parada más cercana al CC La Candelaria.",
+    "referenceSign": "LECUNA / CANDELARIA / CAPITOLIO",
+    "landmarkImage": {
+      "caption": "Parada referencial de La Hoyada hacia la avenida Lecuna."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Punto de descenso comunitario; la parada exacta puede variar."
+    }
+  },
+  {
+    "id": "candelaria-av-urdaneta",
+    "name": "Parada Av. Urdaneta / La Candelaria",
+    "zoneId": "la-candelaria",
+    "coords": [
+      10.5035,
+      -66.9082
+    ],
+    "exactSpotDescription": "Baja en la esquina de Av. Urdaneta con la calle de La Candelaria y camina hacia el este hasta la avenida Este 0. La entrada del centro comercial queda a unos cinco minutos a pie.",
+    "referenceSign": "CANDELARIA / AV. URDANETA",
+    "landmarkImage": {
+      "caption": "Zona de descenso referencial en la avenida Urdaneta. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Ministerio_p%C3%BAblico_and_Universal_buildings_in_Caracas.jpg/960px-Ministerio_p%C3%BAblico_and_Universal_buildings_in_Caracas.jpg",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Punto aproximado de descenso; verifica la esquina con el conductor."
+    }
+  },
+  {
+    "id": "capitolio-parada-suburbana",
+    "name": "Parada suburbana Capitolio",
+    "zoneId": "capitolio",
+    "coords": [
+      10.5058,
+      -66.919
+    ],
+    "exactSpotDescription": "Acera cercana a la salida del Metro Capitolio, del lado de la avenida. Las unidades hacia el litoral muestran el destino en el parabrisas y a veces solo salen cuando completan puestos.",
+    "referenceSign": "CATIA LA MAR / LA GUAIRA",
+    "landmarkImage": {
+      "caption": "Parada suburbana referencial cerca del Metro Capitolio."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Punto de salida suburbana comunitario; requiere validación de campo."
+    }
+  },
+  {
+    "id": "silencio-parada-suburbana",
+    "name": "Parada suburbana El Silencio",
+    "zoneId": "el-silencio",
+    "coords": [
+      10.5033,
+      -66.9187
+    ],
+    "exactSpotDescription": "Acera de la avenida Baralt, cerca del acceso de El Silencio. Las camionetas hacia La Guaira y Catia La Mar cargan en distintos puntos de la cuadra; revisa el letrero antes de subir.",
+    "referenceSign": "LA GUAIRA / CATIA LA MAR",
+    "landmarkImage": {
+      "caption": "Punto referencial de camionetas suburbanas en El Silencio."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Parada referencial; el punto exacto cambia con la vigilancia y el tráfico."
+    }
+  },
+  {
+    "id": "gato-negro-metrobus-531",
+    "name": "Metrobús 531 - Gato Negro",
+    "zoneId": "gato-negro",
+    "coords": [
+      10.5157,
+      -66.9392
+    ],
+    "exactSpotDescription": "Salida oeste del Metro Gato Negro, acera frente a la autopista. La parada del Metrobús 531 está señalizada junto al acceso y las unidades hacia Catia La Mar salen con frecuencia variable.",
+    "referenceSign": "METROBÚS 531 - CATIA LA MAR",
+    "landmarkImage": {
+      "caption": "Parada referencial del Metrobús 531 fuera del Metro Gato Negro."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Servicio 531 identificado; horario y punto exacto deben confirmarse en sitio."
+    }
+  },
+  {
+    "id": "gato-negro-parada-suburbana",
+    "name": "Parada suburbana Gato Negro",
+    "zoneId": "gato-negro",
+    "coords": [
+      10.5149,
+      -66.9402
+    ],
+    "exactSpotDescription": "Unos metros más abajo de la salida oeste del Metro Gato Negro, sobre la acera que baja hacia la autopista. Las busetas y camionetas suburbanas al litoral no siempre comparten la parada del Metrobús.",
+    "referenceSign": "CATIA LA MAR / LA GUAIRA",
+    "landmarkImage": {
+      "caption": "Parada suburbana referencial a pocos metros del Metro Gato Negro."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Punto comunitario; la distancia respecto al Metrobús debe revisarse en campo."
+    }
+  },
+  {
+    "id": "catia-la-mar-playa-verde-parada",
+    "name": "Catia La Mar - Parada Playa Verde",
+    "zoneId": "catia-la-mar-playa-verde",
+    "coords": [
+      10.6087553,
+      -66.9988246
+    ],
+    "exactSpotDescription": "Baja en la acera este de la avenida principal de Playa Verde, frente a la parada de busetas y antes del cruce hacia la playa. Confirma con el conductor si la unidad continúa hacia Plaza Mayor o La Guaira.",
+    "referenceSign": "PLAYA VERDE / CATIA LA MAR",
+    "landmarkImage": {
+      "url": "",
+      "source": "community",
+      "caption": "Referencia comunitaria de la parada en Playa Verde, Catia La Mar."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/node/5429356770",
+      "checkedAt": "2026-12-12",
+      "note": "Punto de referencia contrastado con OpenStreetMap; falta confirmar la acera y el letrero con una foto reciente."
+    }
+  },
+  {
+    "id": "catia-la-mar-plaza-mayor",
+    "name": "Catia La Mar - Plaza Mayor",
+    "zoneId": "catia-la-mar",
+    "coords": [
+      10.6005,
+      -67.015
+    ],
+    "exactSpotDescription": "Descenso en la avenida principal de Catia La Mar, cerca de la Plaza Mayor. Confirma con el conductor si la unidad sigue al terminal La Zorra o a La Guaira antes de bajarte.",
+    "referenceSign": "PLAZA MAYOR / CATIA LA MAR",
+    "landmarkImage": {
+      "caption": "Zona referencial de descenso en Plaza Mayor, Catia La Mar. Fotografía de Wikimedia Commons.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Cielo_y_vista_aereas_de_Catia_La_Mar_2012_005.jpg/960px-Cielo_y_vista_aereas_de_Catia_La_Mar_2012_005.jpg",
+      "source": "wikimedia"
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Punto urbano referencial; el descenso exacto depende del tráfico y la ruta."
+    }
+  },
+  {
+    "id": "catia-la-mar-av-atlantida-parada",
+    "name": "Catia La Mar - Parada Av. Atlántida",
+    "zoneId": "catia-la-mar-av-atlantida",
+    "coords": [
+      10.6054291,
+      -67.0315935
+    ],
+    "exactSpotDescription": "Sobre la avenida Atlántida, en la acera del sentido hacia el oeste, frente al comercio de la esquina y antes de la subida al sector. Confirma si la unidad dobla hacia La Soublette o sigue al terminal.",
+    "referenceSign": "AV. ATLÁNTIDA / LA SOUBLETTE",
+    "landmarkImage": {
+      "url": "",
+      "source": "community",
+      "caption": "Referencia comunitaria de la parada en la avenida Atlántida."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/way/79292352",
+      "checkedAt": "2026-12-12",
+      "note": "Avenida identificada en OpenStreetMap; el punto exacto de carga debe verificarse en calle."
+    }
+  },
+  {
+    "id": "catia-la-mar-la-soublette-parada",
+    "name": "Catia La Mar - Parada La Soublette",
+    "zoneId": "catia-la-mar-la-soublette",
+    "coords": [
+      10.5947212,
+      -67.0389763
+    ],
+    "exactSpotDescription": "En la calle Páez, a pocos metros del cruce con La Soublette. La unidad para del lado del comercio; camina hacia la esquina y pregunta por la bajada al terminal o a la avenida principal.",
+    "referenceSign": "LA SOUBLETTE / TERMINAL",
+    "landmarkImage": {
+      "url": "",
+      "source": "community",
+      "caption": "Referencia comunitaria de la parada en La Soublette."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/way/79292553",
+      "checkedAt": "2026-12-12",
+      "note": "Cruce identificado en OpenStreetMap; el punto de parada puede moverse con el tráfico local."
+    }
+  },
+  {
+    "id": "catia-la-mar-terminal-zorra",
+    "name": "Catia La Mar - Terminal La Zorra",
+    "zoneId": "catia-la-mar",
+    "coords": [
+      10.6006474,
+      -67.0397454
+    ],
+    "exactSpotDescription": "Terminal de camionetas y busetas de Catia La Mar. Al bajar, ubica la salida hacia la avenida principal y confirma cómo continuar hacia tu destino local.",
+    "referenceSign": "TERMINAL LA ZORRA / CATIA LA MAR",
+    "landmarkImage": {
+      "caption": "Terminal La Zorra como referencia de llegada a Catia La Mar."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Terminal identificado de forma referencial; servicios y accesos pueden cambiar."
+    }
+  },
+  {
+    "id": "la-guaira-terminal",
+    "name": "La Guaira - Terminal de pasajeros",
+    "zoneId": "la-guaira",
+    "coords": [
+      10.6011,
+      -66.9327
+    ],
+    "exactSpotDescription": "Terminal de pasajeros del casco de La Guaira. Verifica si tu unidad termina aquí o continúa hacia Catia La Mar antes de bajarte.",
+    "referenceSign": "LA GUAIRA / TERMINAL",
+    "landmarkImage": {
+      "caption": "Terminal de pasajeros de La Guaira, referencia de llegada."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Terminal referencial; la operación suburbana debe confirmarse con el conductor."
+    }
+  },
+  {
+    "id": "metro-el-silencio",
+    "name": "Metro El Silencio - enlace Línea 2",
+    "zoneId": "el-silencio",
+    "coords": [
+      10.5061,
+      -66.9188
+    ],
+    "exactSpotDescription": "Acceso del Metro El Silencio sobre la avenida principal, junto al eje Capitolio-La Hoyada. Para tomar la Línea 2, entra por el acceso señalizado y confirma en el mapa de la estación el andén hacia Antímano y Caricuao.",
+    "referenceSign": "METRO LÍNEA 2 - ANTÍMANO / CARICUAO",
+    "landmarkImage": {
+      "caption": "Acceso referencial del Metro El Silencio para enlazar con la Línea 2."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "Enlace de la Línea 2 identificado; accesos y tiempos deben confirmarse en la estación."
+    }
+  },
+  {
+    "id": "metro-antimano",
+    "name": "Metro Antímano",
+    "zoneId": "antimano",
+    "coords": [
+      10.4655158,
+      -66.9786238
+    ],
+    "exactSpotDescription": "Salida del Metro Antímano hacia la avenida principal. Cruza por el paso peatonal y ubica la acera del sentido de tu viaje; varias camionetas cargan a pocos metros de la escalera de salida.",
+    "referenceSign": "METRO ANTÍMANO - AV. PRINCIPAL",
+    "landmarkImage": {
+      "caption": "Entorno referencial del Metro Antímano y su avenida principal."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Ant%C3%ADmano%20metro%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Estación localizada con OpenStreetMap; salida y paradas superficiales requieren revisión de campo."
+    }
+  },
+  {
+    "id": "metro-caricuao",
+    "name": "Metro Caricuao",
+    "zoneId": "caricuao",
+    "coords": [
+      10.4347956,
+      -66.981246
+    ],
+    "exactSpotDescription": "Acceso principal del Metro Caricuao. Al salir, revisa el lado de la avenida donde esperan las camionetas hacia La Vega o Ruiz Pineda y confirma el letrero antes de abordar.",
+    "referenceSign": "METRO CARICUAO - LÍNEA 2",
+    "landmarkImage": {
+      "caption": "Acceso referencial al Metro Caricuao y su área de transbordo superficial."
+    },
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Caricuao%20metro%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Estación localizada con OpenStreetMap; el punto de enlace superficial es referencial."
+    }
+  },
+  {
+    "id": "la-vega-parada-central",
+    "name": "La Vega - parada central",
+    "zoneId": "la-vega",
+    "coords": [
+      10.4741863,
+      -66.9474232
+    ],
+    "exactSpotDescription": "Acera de la vía principal de La Vega, cerca del comercio de referencia del sector central. Las unidades hacia Coche y el centro cargan en fila; pregunta al conductor si sube por la autopista o por la avenida intercomunal.",
+    "referenceSign": "LA VEGA - COCHE / CENTRO",
+    "landmarkImage": {
+      "caption": "Punto referencial de abordaje en el sector central de La Vega."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=La%20Vega%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Punto comunitario de La Vega; la acera y la unidad de referencia pueden cambiar."
+    }
+  },
+  {
+    "id": "baruta-parada-centro",
+    "name": "Baruta - parada del pueblo",
+    "zoneId": "baruta",
+    "coords": [
+      10.4353,
+      -66.8737
+    ],
+    "exactSpotDescription": "Parada sobre la vía principal del pueblo de Baruta, cerca del casco comercial y de la plaza. Confirma si la camioneta continúa a El Hatillo o si debes bajarte aquí para tomar otra unidad.",
+    "referenceSign": "BARUTA / EL HATILLO",
+    "landmarkImage": {
+      "caption": "Referencia urbana del casco de Baruta y sus paradas de camionetas."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Baruta%2C%20Miranda",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario Baruta-El Hatillo; el punto exacto debe validarse con residentes."
+    }
+  },
+  {
+    "id": "el-hatillo-parada-casco",
+    "name": "El Hatillo - parada del casco",
+    "zoneId": "el-hatillo",
+    "coords": [
+      10.4247,
+      -66.8261
+    ],
+    "exactSpotDescription": "Descenso en la entrada del casco de El Hatillo, cerca de la plaza y del estacionamiento de referencia. Algunas unidades siguen hasta la carretera; pregunta al conductor antes de bajarte en el punto correcto.",
+    "referenceSign": "EL HATILLO - CASCO CENTRAL",
+    "landmarkImage": {
+      "caption": "Entrada referencial al casco colonial de El Hatillo."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=El%20Hatillo%2C%20Miranda",
+      "checkedAt": "2026-12-12",
+      "note": "Punto comunitario en el casco; la bajada puede variar según el tráfico y la unidad."
+    }
+  },
+  {
+    "id": "el-valle-parada-av-victoria",
+    "name": "El Valle - enlace hacia Av. Victoria",
+    "zoneId": "el-valle",
+    "coords": [
+      10.4645,
+      -66.9127
+    ],
+    "exactSpotDescription": "Acera de la avenida de El Valle, a pocos metros de la salida del Metro. Busca la unidad que anuncia Av. Victoria o Victoria Plaza y confirma que no se desvíe por una calle lateral.",
+    "referenceSign": "AV. VICTORIA / VICTORIA PLAZA",
+    "landmarkImage": {
+      "caption": "Parada de enlace en El Valle hacia la avenida Victoria."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Enlace comunitario desde El Valle; la ubicación de la acera y la frecuencia son referenciales."
+    }
+  },
+  {
+    "id": "av-victoria-parada",
+    "name": "Av. Victoria - parada comercial",
+    "zoneId": "av-victoria",
+    "coords": [
+      10.4860755,
+      -66.9093399
+    ],
+    "exactSpotDescription": "Parada sobre la avenida Victoria, frente al eje comercial de Victoria Plaza. Para regresar a El Valle, cruza en el paso peatonal y toma la acera del sentido contrario.",
+    "referenceSign": "AV. VICTORIA / EL VALLE",
+    "landmarkImage": {
+      "caption": "Eje comercial de la avenida Victoria, cerca de Victoria Plaza."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Centro%20Comercial%20Victoria%20Plaza%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Referencia comercial localizada; el punto de parada debe confirmarse con residentes."
+    }
+  },
+  {
+    "id": "san-martin-parada-av",
+    "name": "San Martín - parada Av. San Martín",
+    "zoneId": "san-martin",
+    "coords": [
+      10.4971,
+      -66.9284
+    ],
+    "exactSpotDescription": "Acera de la avenida San Martín, junto a la parada de referencia del sector. Las camionetas hacia Fuerzas Armadas y Capitolio paran del lado de la numeración par; verifica el sentido antes de subir.",
+    "referenceSign": "SAN MARTÍN - FUERZAS ARMADAS / CAPITOLIO",
+    "landmarkImage": {
+      "caption": "Avenida San Martín y referencia de parada en el sector central."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=San%20Mart%C3%ADn%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario sobre la avenida San Martín; parada y sentido deben validarse en calle."
+    }
+  },
+  {
+    "id": "fuerzas-armadas-parada",
+    "name": "Fuerzas Armadas - parada este",
+    "zoneId": "fuerzas-armadas",
+    "coords": [
+      10.5104,
+      -66.9081
+    ],
+    "exactSpotDescription": "Parada sobre la avenida Fuerzas Armadas, en la acera del sentido hacia San Martín y el centro. Usa el semáforo y el edificio de referencia para no confundir la acera opuesta.",
+    "referenceSign": "FUERZAS ARMADAS - SAN MARTÍN / CAPITOLIO",
+    "landmarkImage": {
+      "caption": "Referencia de la avenida Fuerzas Armadas y su parada este."
+    },
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Avenida%20Fuerzas%20Armadas%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario sobre Fuerzas Armadas; la parada exacta requiere verificación."
+    }
+  }
+]

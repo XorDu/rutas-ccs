@@ -1,0 +1,1565 @@
+[
+  {
+    "id": "metro-l1",
+    "code": "L1",
+    "name": "Metro Línea 1 (Propatria – Palo Verde)",
+    "operatorType": "metro",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.1,
+      "notes": "Monto simbólico usado solo para ordenar alternativas. No es una tarifa oficial: confirma el pasaje vigente en la taquilla."
+    },
+    "schedule": {
+      "days": "Lunes a domingo",
+      "approximateHours": "Aproximadamente de 5:30 a 23:00",
+      "frequency": "Entre 3 y 8 minutos en hora pico; puede aumentar fuera de pico",
+      "notes": "Horario referencial. El Metro puede cerrar accesos o cambiar el servicio por mantenimiento; revisa los avisos de la estación."
+    },
+    "stops": [
+      {
+        "stopId": "metro-propatria",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "metro-agua-salud",
+        "travelMinutes": 3
+      },
+      {
+        "stopId": "metro-catia",
+        "travelMinutes": 6
+      },
+      {
+        "stopId": "metro-gato-negro",
+        "travelMinutes": 9
+      },
+      {
+        "stopId": "metro-capitolio",
+        "travelMinutes": 12
+      },
+      {
+        "stopId": "metro-la-hoyada",
+        "travelMinutes": 14
+      },
+      {
+        "stopId": "metro-parque-carabobo",
+        "travelMinutes": 16
+      },
+      {
+        "stopId": "metro-bellas-artes",
+        "travelMinutes": 19
+      },
+      {
+        "stopId": "metro-colegio-ingenieros",
+        "travelMinutes": 21
+      },
+      {
+        "stopId": "metro-plaza-venezuela",
+        "travelMinutes": 23
+      },
+      {
+        "stopId": "metro-sabana-grande",
+        "travelMinutes": 25
+      },
+      {
+        "stopId": "metro-chacaito",
+        "travelMinutes": 27
+      },
+      {
+        "stopId": "metro-chacao",
+        "travelMinutes": 30
+      },
+      {
+        "stopId": "metro-altamira",
+        "travelMinutes": 33
+      },
+      {
+        "stopId": "metro-los-dos-caminos",
+        "travelMinutes": 36
+      },
+      {
+        "stopId": "metro-los-cortijos",
+        "travelMinutes": 39
+      },
+      {
+        "stopId": "metro-la-california",
+        "travelMinutes": 42
+      },
+      {
+        "stopId": "metro-petare",
+        "travelMinutes": 45
+      },
+      {
+        "stopId": "metro-palo-verde",
+        "travelMinutes": 48
+      }
+    ],
+    "coordinates": [
+      [
+        10.505,
+        -66.956
+      ],
+      [
+        10.511,
+        -66.944
+      ],
+      [
+        10.513,
+        -66.94
+      ],
+      [
+        10.5156721,
+        -66.9393814
+      ],
+      [
+        10.5048974,
+        -66.9176005
+      ],
+      [
+        10.5033702,
+        -66.910527
+      ],
+      [
+        10.5023442,
+        -66.9054419
+      ],
+      [
+        10.5016,
+        -66.8975
+      ],
+      [
+        10.4994,
+        -66.8888
+      ],
+      [
+        10.4958021,
+        -66.8814847
+      ],
+      [
+        10.4965,
+        -66.8755
+      ],
+      [
+        10.4909905,
+        -66.8683538
+      ],
+      [
+        10.4962,
+        -66.8575
+      ],
+      [
+        10.4962,
+        -66.848
+      ],
+      [
+        10.4919,
+        -66.8395
+      ],
+      [
+        10.4868,
+        -66.8281
+      ],
+      [
+        10.4825,
+        -66.817
+      ],
+      [
+        10.4777,
+        -66.81
+      ],
+      [
+        10.4755,
+        -66.7985
+      ]
+    ],
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Secuencia de estaciones contrastada con un listado público; tiempos y horarios son aproximados."
+    }
+  },
+  {
+    "id": "metro-l3",
+    "code": "L3",
+    "name": "Metro Línea 3 (Plaza Venezuela – La Rinconada)",
+    "operatorType": "metro",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.1,
+      "notes": "Monto simbólico usado solo para ordenar alternativas. No es una tarifa oficial: confirma el pasaje vigente en la taquilla."
+    },
+    "schedule": {
+      "days": "Lunes a domingo",
+      "approximateHours": "Aproximadamente de 5:30 a 23:00",
+      "frequency": "Entre 3 y 8 minutos en hora pico; puede aumentar fuera de pico",
+      "notes": "Horario referencial. La conexión con la Línea 1 se hace dentro de Plaza Venezuela y requiere caminar entre andenes."
+    },
+    "stops": [
+      {
+        "stopId": "metro-plaza-venezuela",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "metro-ciudad-universitaria",
+        "travelMinutes": 3
+      },
+      {
+        "stopId": "metro-los-simbolos",
+        "travelMinutes": 6
+      },
+      {
+        "stopId": "metro-la-bandera",
+        "travelMinutes": 10
+      },
+      {
+        "stopId": "metro-el-valle",
+        "travelMinutes": 14
+      },
+      {
+        "stopId": "metro-los-jardines",
+        "travelMinutes": 18
+      },
+      {
+        "stopId": "metro-coche",
+        "travelMinutes": 21
+      },
+      {
+        "stopId": "metro-mercado",
+        "travelMinutes": 24
+      },
+      {
+        "stopId": "metro-la-rinconada",
+        "travelMinutes": 28
+      }
+    ],
+    "coordinates": [
+      [
+        10.4958021,
+        -66.8814847
+      ],
+      [
+        10.4905,
+        -66.8905
+      ],
+      [
+        10.488,
+        -66.897
+      ],
+      [
+        10.4748,
+        -66.9033
+      ],
+      [
+        10.4638,
+        -66.9105
+      ],
+      [
+        10.4589571,
+        -66.9165304
+      ],
+      [
+        10.4578,
+        -66.9258
+      ],
+      [
+        10.4525,
+        -66.9345
+      ],
+      [
+        10.4395,
+        -66.946
+      ]
+    ],
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://transit.navitime.com/vi/ve/line/00000003",
+      "checkedAt": "2026-12-12",
+      "note": "Secuencia de estaciones contrastada; tiempos y polilínea son aproximados."
+    }
+  },
+  {
+    "id": "metrobus-531",
+    "code": "531",
+    "name": "Metrobús 531 (Gato Negro – Catia La Mar)",
+    "operatorType": "metrobus",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.15,
+      "notes": "Monto simbólico para comparar alternativas. El pasaje del Metrobús es referencial y puede cambiar sin aviso."
+    },
+    "schedule": {
+      "days": "Lunes a domingo",
+      "approximateHours": "Aproximadamente de 5:00 a 21:00",
+      "frequency": "Salidas variables; a veces espera hasta completar puestos",
+      "notes": "La frecuencia depende de la demanda y del tráfico en la autopista. Confirma en la parada si el servicio está operando."
+    },
+    "stops": [
+      {
+        "stopId": "gato-negro-metrobus-531",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "catia-la-mar-playa-verde-parada",
+        "travelMinutes": 31
+      },
+      {
+        "stopId": "catia-la-mar-plaza-mayor",
+        "travelMinutes": 39
+      },
+      {
+        "stopId": "catia-la-mar-av-atlantida-parada",
+        "travelMinutes": 44
+      },
+      {
+        "stopId": "catia-la-mar-la-soublette-parada",
+        "travelMinutes": 49
+      },
+      {
+        "stopId": "catia-la-mar-terminal-zorra",
+        "travelMinutes": 53
+      }
+    ],
+    "coordinates": [
+      [
+        10.5157,
+        -66.9392
+      ],
+      [
+        10.522,
+        -66.946
+      ],
+      [
+        10.537,
+        -66.961
+      ],
+      [
+        10.558,
+        -66.985
+      ],
+      [
+        10.58,
+        -67.002
+      ],
+      [
+        10.6087553,
+        -66.9988246
+      ],
+      [
+        10.6005,
+        -67.015
+      ],
+      [
+        10.6054291,
+        -67.0315935
+      ],
+      [
+        10.5947212,
+        -67.0389763
+      ],
+      [
+        10.6006474,
+        -67.0397454
+      ]
+    ],
+    "dataQuality": {
+      "status": "referencial",
+      "checkedAt": "2026-12-12",
+      "note": "El servicio 531 y su salida cerca de Gato Negro se documentan como referencia; horario y parada exacta requieren validación de campo."
+    }
+  },
+  {
+    "id": "suburbana-gato-negro-catia",
+    "code": "GL-01",
+    "name": "Camioneta suburbana Gato Negro – Catia La Mar",
+    "operatorType": "suburbana",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.9,
+      "notes": "Tarifa simbólica de referencia para el litoral. El monto real depende del operador, el punto de abordaje y el destino final."
+    },
+    "schedule": {
+      "days": "Lunes a domingo",
+      "approximateHours": "Aproximadamente de 5:00 a 20:30",
+      "frequency": "Salidas frecuentes en la mañana; disminuyen después de las 6:00 p. m.",
+      "notes": "Las unidades pueden esperar en la parada hasta llenar puestos. Si vas de noche, confirma que el servicio siga activo."
+    },
+    "stops": [
+      {
+        "stopId": "gato-negro-parada-suburbana",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "catia-la-mar-playa-verde-parada",
+        "travelMinutes": 26
+      },
+      {
+        "stopId": "catia-la-mar-plaza-mayor",
+        "travelMinutes": 34
+      },
+      {
+        "stopId": "catia-la-mar-av-atlantida-parada",
+        "travelMinutes": 39
+      },
+      {
+        "stopId": "catia-la-mar-la-soublette-parada",
+        "travelMinutes": 44
+      },
+      {
+        "stopId": "catia-la-mar-terminal-zorra",
+        "travelMinutes": 48
+      }
+    ],
+    "coordinates": [
+      [
+        10.5149,
+        -66.9402
+      ],
+      [
+        10.517,
+        -66.943
+      ],
+      [
+        10.535,
+        -66.96
+      ],
+      [
+        10.56,
+        -66.985
+      ],
+      [
+        10.59,
+        -67.006
+      ],
+      [
+        10.6087553,
+        -66.9988246
+      ],
+      [
+        10.6005,
+        -67.015
+      ],
+      [
+        10.6054291,
+        -67.0315935
+      ],
+      [
+        10.5947212,
+        -67.0389763
+      ],
+      [
+        10.6006474,
+        -67.0397454
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Punto de salida comunitario unos metros más abajo del Metrobús; no debe presentarse como parada oficial."
+    }
+  },
+  {
+    "id": "suburbana-capitolio-catia",
+    "code": "CT-02",
+    "name": "Camioneta suburbana Capitolio – Catia La Mar",
+    "operatorType": "suburbana",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.9,
+      "notes": "Tarifa simbólica de referencia. El cobro puede variar si la unidad sale del centro o pasa por El Silencio."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 19:30",
+      "frequency": "Salidas irregulares; mayor oferta en la mañana",
+      "notes": "Los puntos de carga en el centro cambian con frecuencia por el tráfico y los operativos. Pregunta en la parada antes de esperar."
+    },
+    "stops": [
+      {
+        "stopId": "capitolio-parada-suburbana",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "silencio-parada-suburbana",
+        "travelMinutes": 4
+      },
+      {
+        "stopId": "catia-la-mar-playa-verde-parada",
+        "travelMinutes": 37
+      },
+      {
+        "stopId": "catia-la-mar-plaza-mayor",
+        "travelMinutes": 45
+      },
+      {
+        "stopId": "catia-la-mar-av-atlantida-parada",
+        "travelMinutes": 50
+      },
+      {
+        "stopId": "catia-la-mar-la-soublette-parada",
+        "travelMinutes": 55
+      },
+      {
+        "stopId": "catia-la-mar-terminal-zorra",
+        "travelMinutes": 59
+      }
+    ],
+    "coordinates": [
+      [
+        10.5058,
+        -66.919
+      ],
+      [
+        10.5033,
+        -66.9187
+      ],
+      [
+        10.507,
+        -66.928
+      ],
+      [
+        10.512,
+        -66.941
+      ],
+      [
+        10.52,
+        -66.952
+      ],
+      [
+        10.54,
+        -66.97
+      ],
+      [
+        10.56,
+        -66.99
+      ],
+      [
+        10.585,
+        -67.005
+      ],
+      [
+        10.6087553,
+        -66.9988246
+      ],
+      [
+        10.6005,
+        -67.015
+      ],
+      [
+        10.6054291,
+        -67.0315935
+      ],
+      [
+        10.5947212,
+        -67.0389763
+      ],
+      [
+        10.6006474,
+        -67.0397454
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Salida suburbana del centro marcada como comunitaria; requiere verificación de punto y horario."
+    }
+  },
+  {
+    "id": "suburbana-silencio-la-guaira",
+    "code": "SL-03",
+    "name": "Camioneta suburbana El Silencio – La Guaira",
+    "operatorType": "suburbana",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 1,
+      "notes": "Tarifa simbólica de referencia para La Guaira. El monto real depende del operador y del punto de llegada."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 19:00",
+      "frequency": "Salidas irregulares; se reduce la oferta al final de la tarde",
+      "notes": "La unidad puede parar en Catia La Mar antes de seguir a La Guaira. Confirma el destino completo con el conductor."
+    },
+    "stops": [
+      {
+        "stopId": "silencio-parada-suburbana",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "capitolio-parada-suburbana",
+        "travelMinutes": 4
+      },
+      {
+        "stopId": "catia-la-mar-plaza-mayor",
+        "travelMinutes": 38
+      },
+      {
+        "stopId": "catia-la-mar-playa-verde-parada",
+        "travelMinutes": 45
+      },
+      {
+        "stopId": "la-guaira-terminal",
+        "travelMinutes": 62
+      }
+    ],
+    "coordinates": [
+      [
+        10.5033,
+        -66.9187
+      ],
+      [
+        10.5058,
+        -66.919
+      ],
+      [
+        10.51,
+        -66.93
+      ],
+      [
+        10.53,
+        -66.96
+      ],
+      [
+        10.56,
+        -66.99
+      ],
+      [
+        10.585,
+        -67.005
+      ],
+      [
+        10.6005,
+        -67.015
+      ],
+      [
+        10.6087553,
+        -66.9988246
+      ],
+      [
+        10.605,
+        -66.98
+      ],
+      [
+        10.6,
+        -66.97
+      ],
+      [
+        10.6011,
+        -66.9327
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Ruta suburbana comunitaria; debe confirmarse con operadores y pasajeros antes de considerarla estable."
+    }
+  },
+  {
+    "id": "camioneta-las-mayas-coche",
+    "code": "LM-01",
+    "name": "Camioneta Las Mayas – Coche",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.3,
+      "notes": "Monto simbólico para comparar alternativas. La tarifa de camioneta cambia con frecuencia y se paga en efectivo."
+    },
+    "schedule": {
+      "days": "Lunes a domingo",
+      "approximateHours": "Aproximadamente de 5:30 a 21:00",
+      "frequency": "Entre 5 y 15 minutos según la demanda",
+      "notes": "Las unidades suelen salir cuando completan puestos. El último viaje puede adelantarse si hay poca demanda."
+    },
+    "stops": [
+      {
+        "stopId": "las-mayas-parada-principal",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "coche-parada-las-mayas",
+        "travelMinutes": 14
+      }
+    ],
+    "coordinates": [
+      [
+        10.4408,
+        -66.9305
+      ],
+      [
+        10.446,
+        -66.928
+      ],
+      [
+        10.45,
+        -66.926
+      ],
+      [
+        10.455,
+        -66.925
+      ],
+      [
+        10.4573,
+        -66.9265
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor barrial referencial; la parada y la frecuencia deben validarse con residentes."
+    }
+  },
+  {
+    "id": "camioneta-las-mayas-plaza",
+    "code": "LM-02",
+    "name": "Camioneta Las Mayas – Plaza Venezuela",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.3,
+      "notes": "Monto simbólico referencial. La tarifa real depende de si la unidad continúa hasta el centro."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 20:30",
+      "frequency": "Entre 10 y 20 minutos",
+      "notes": "No todas las unidades de Las Mayas llegan a Plaza Venezuela. Revisa el letrero del parabrisas antes de subir."
+    },
+    "stops": [
+      {
+        "stopId": "las-mayas-parada-principal",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 14
+      },
+      {
+        "stopId": "plaza-venezuela-parada-urbana",
+        "travelMinutes": 25
+      }
+    ],
+    "coordinates": [
+      [
+        10.4408,
+        -66.9305
+      ],
+      [
+        10.446,
+        -66.928
+      ],
+      [
+        10.45,
+        -66.926
+      ],
+      [
+        10.455,
+        -66.925
+      ],
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.462,
+        -66.92
+      ],
+      [
+        10.47,
+        -66.91
+      ],
+      [
+        10.48,
+        -66.898
+      ],
+      [
+        10.49,
+        -66.888
+      ],
+      [
+        10.4952,
+        -66.8831
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Ruta y frecuencia comunitarias; requiere confirmación en la parada."
+    }
+  },
+  {
+    "id": "camioneta-las-mayas-capitolio",
+    "code": "LM-03",
+    "name": "Camioneta Las Mayas – Capitolio",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.35,
+      "notes": "Monto simbólico referencial. Confirma el destino y el pasaje con el conductor antes de abordar."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 19:30",
+      "frequency": "Entre 15 y 25 minutos",
+      "notes": "La oferta hacia el centro se reduce después de la tarde. Algunas unidades solo llegan a La Hoyada."
+    },
+    "stops": [
+      {
+        "stopId": "las-mayas-parada-principal",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 14
+      },
+      {
+        "stopId": "la-hoyada-parada-lecuna",
+        "travelMinutes": 26
+      },
+      {
+        "stopId": "capitolio-parada-suburbana",
+        "travelMinutes": 30
+      }
+    ],
+    "coordinates": [
+      [
+        10.4408,
+        -66.9305
+      ],
+      [
+        10.446,
+        -66.928
+      ],
+      [
+        10.45,
+        -66.926
+      ],
+      [
+        10.455,
+        -66.925
+      ],
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.47,
+        -66.918
+      ],
+      [
+        10.49,
+        -66.914
+      ],
+      [
+        10.5058,
+        -66.9134
+      ],
+      [
+        10.5058,
+        -66.919
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario con destino variable; no se presenta como servicio oficial."
+    }
+  },
+  {
+    "id": "camioneta-los-jardines-centro",
+    "code": "LJ-04",
+    "name": "Camioneta Los Jardines – La Candelaria (Av. Urdaneta)",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.3,
+      "notes": "Monto simbólico para comparar alternativas. La tarifa real puede variar si la unidad entra hasta La Candelaria."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 20:00",
+      "frequency": "Entre 8 y 20 minutos",
+      "notes": "Algunas unidades terminan en La Hoyada o cerca de la avenida Lecuna. Pide bajar en la parada más cercana a La Candelaria."
+    },
+    "stops": [
+      {
+        "stopId": "los-jardines-parada-centro",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 7
+      },
+      {
+        "stopId": "la-hoyada-parada-lecuna",
+        "travelMinutes": 22
+      },
+      {
+        "stopId": "candelaria-av-urdaneta",
+        "travelMinutes": 27
+      }
+    ],
+    "coordinates": [
+      [
+        10.4583,
+        -66.918
+      ],
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.46,
+        -66.923
+      ],
+      [
+        10.468,
+        -66.918
+      ],
+      [
+        10.48,
+        -66.915
+      ],
+      [
+        10.495,
+        -66.914
+      ],
+      [
+        10.5058,
+        -66.9134
+      ],
+      [
+        10.5035,
+        -66.9082
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario; el final real puede quedar antes de La Candelaria y requerir caminata."
+    }
+  },
+  {
+    "id": "camioneta-las-mayas-candelaria",
+    "code": "LM-04",
+    "name": "Camioneta Las Mayas – La Candelaria",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.35,
+      "notes": "Monto simbólico para comparar alternativas. La tarifa puede variar si la unidad termina en La Hoyada o continúa hasta La Candelaria."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 19:30",
+      "frequency": "Entre 12 y 25 minutos según la demanda",
+      "notes": "La oferta hacia La Candelaria disminuye al final de la tarde. Algunas unidades solo anuncian La Hoyada o el centro."
+    },
+    "stops": [
+      {
+        "stopId": "las-mayas-parada-principal",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 14
+      },
+      {
+        "stopId": "la-hoyada-parada-lecuna",
+        "travelMinutes": 26
+      },
+      {
+        "stopId": "candelaria-av-urdaneta",
+        "travelMinutes": 31
+      }
+    ],
+    "coordinates": [
+      [
+        10.4310839,
+        -66.9247059
+      ],
+      [
+        10.4408,
+        -66.9305
+      ],
+      [
+        10.446,
+        -66.928
+      ],
+      [
+        10.45,
+        -66.926
+      ],
+      [
+        10.455,
+        -66.925
+      ],
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.47,
+        -66.918
+      ],
+      [
+        10.49,
+        -66.914
+      ],
+      [
+        10.5058,
+        -66.9134
+      ],
+      [
+        10.5035,
+        -66.9082
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario aproximado; el destino final y la parada activa deben confirmarse con residentes y conductores."
+    }
+  },
+  {
+    "id": "camioneta-los-jardines-capitolio",
+    "code": "LJ-06",
+    "name": "Camioneta Los Jardines – Capitolio",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.3,
+      "notes": "Monto simbólico referencial. La tarifa real depende de la unidad y del punto de descenso en el centro."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 20:00",
+      "frequency": "Entre 10 y 20 minutos",
+      "notes": "No todas las camionetas de Los Jardines llegan al Capitolio. Revisa el letrero del parabrisas y confirma el destino antes de subir."
+    },
+    "stops": [
+      {
+        "stopId": "los-jardines-parada-centro",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 7
+      },
+      {
+        "stopId": "la-hoyada-parada-lecuna",
+        "travelMinutes": 22
+      },
+      {
+        "stopId": "capitolio-parada-suburbana",
+        "travelMinutes": 27
+      }
+    ],
+    "coordinates": [
+      [
+        10.4583,
+        -66.918
+      ],
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.46,
+        -66.923
+      ],
+      [
+        10.468,
+        -66.918
+      ],
+      [
+        10.48,
+        -66.915
+      ],
+      [
+        10.495,
+        -66.914
+      ],
+      [
+        10.5058,
+        -66.9134
+      ],
+      [
+        10.5058,
+        -66.919
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario aproximado; la salida y el descenso cerca de Capitolio requieren validación de campo."
+    }
+  },
+  {
+    "id": "camioneta-los-jardines-plaza",
+    "code": "LJ-05",
+    "name": "Camioneta Los Jardines – Plaza Venezuela",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.25,
+      "notes": "Monto simbólico referencial. El pasaje se paga en efectivo y puede cambiar sin aviso."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 20:30",
+      "frequency": "Entre 8 y 18 minutos",
+      "notes": "No todas las unidades usan el mismo punto de salida en Los Jardines. Confirma con el conductor antes de esperar."
+    },
+    "stops": [
+      {
+        "stopId": "los-jardines-parada-centro",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 7
+      },
+      {
+        "stopId": "plaza-venezuela-parada-urbana",
+        "travelMinutes": 18
+      }
+    ],
+    "coordinates": [
+      [
+        10.4583,
+        -66.918
+      ],
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.462,
+        -66.92
+      ],
+      [
+        10.47,
+        -66.91
+      ],
+      [
+        10.48,
+        -66.898
+      ],
+      [
+        10.49,
+        -66.888
+      ],
+      [
+        10.4952,
+        -66.8831
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario; requiere verificación de punto de salida."
+    }
+  },
+  {
+    "id": "camioneta-coche-centro",
+    "code": "CC-06",
+    "name": "Camioneta Coche – La Candelaria",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.35,
+      "notes": "Monto simbólico de referencia. La tarifa puede variar según el punto de descenso en el centro."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 20:00",
+      "frequency": "Entre 10 y 20 minutos",
+      "notes": "La unidad puede desviarse por el centro según el tráfico. Confirma el punto de descenso con el conductor."
+    },
+    "stops": [
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "capitolio-parada-suburbana",
+        "travelMinutes": 12
+      },
+      {
+        "stopId": "la-hoyada-parada-lecuna",
+        "travelMinutes": 16
+      },
+      {
+        "stopId": "candelaria-av-urdaneta",
+        "travelMinutes": 21
+      }
+    ],
+    "coordinates": [
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.47,
+        -66.923
+      ],
+      [
+        10.49,
+        -66.921
+      ],
+      [
+        10.5058,
+        -66.919
+      ],
+      [
+        10.5058,
+        -66.9134
+      ],
+      [
+        10.5035,
+        -66.9082
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Recorrido comunitario aproximado; no se presenta como línea oficial."
+    }
+  },
+  {
+    "id": "metro-l2",
+    "code": "L2",
+    "name": "Metro Línea 2 (El Silencio – Caricuao)",
+    "operatorType": "metro",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.1,
+      "notes": "Monto simbólico usado solo para ordenar alternativas. No es una tarifa oficial: confirma el pasaje en la taquilla."
+    },
+    "schedule": {
+      "days": "Lunes a domingo",
+      "approximateHours": "Aproximadamente de 5:30 a 23:00",
+      "frequency": "Entre 3 y 8 minutos en hora pico; puede aumentar fuera de pico",
+      "notes": "Horario referencial. Esta línea enlaza El Silencio con Antímano y Caricuao; la estación de transbordo y los accesos deben confirmarse en sitio."
+    },
+    "stops": [
+      {
+        "stopId": "metro-el-silencio",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "metro-antimano",
+        "travelMinutes": 24
+      },
+      {
+        "stopId": "metro-caricuao",
+        "travelMinutes": 38
+      }
+    ],
+    "coordinates": [
+      [
+        10.5061,
+        -66.9188
+      ],
+      [
+        10.5019,
+        -66.928
+      ],
+      [
+        10.4977,
+        -66.9371
+      ],
+      [
+        10.4898,
+        -66.9453
+      ],
+      [
+        10.4828,
+        -66.9517
+      ],
+      [
+        10.4779,
+        -66.9574
+      ],
+      [
+        10.4743,
+        -66.9674
+      ],
+      [
+        10.4655158,
+        -66.9786238
+      ],
+      [
+        10.4559,
+        -66.9859
+      ],
+      [
+        10.4468,
+        -66.9855
+      ],
+      [
+        10.4395,
+        -66.9854
+      ],
+      [
+        10.4347956,
+        -66.981246
+      ]
+    ],
+    "dataQuality": {
+      "status": "referencial",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Caricuao%20metro%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Trazado simplificado de la Línea 2; paradas intermedias omitidas, tiempos y polilínea son aproximados."
+    }
+  },
+  {
+    "id": "camioneta-coche-la-vega",
+    "code": "LV-07",
+    "name": "Camioneta Coche – La Vega",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.3,
+      "notes": "Monto simbólico para comparar alternativas. No es una tarifa oficial: confirma el pasaje vigente con el conductor."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 19:30",
+      "frequency": "Cada 10 a 25 minutos según la demanda",
+      "notes": "Frecuencia comunitaria referencial. Al final de la tarde puede disminuir la oferta y las unidades suelen esperar cupo."
+    },
+    "stops": [
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "la-vega-parada-central",
+        "travelMinutes": 14
+      }
+    ],
+    "coordinates": [
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.462,
+        -66.933
+      ],
+      [
+        10.466,
+        -66.941
+      ],
+      [
+        10.471,
+        -66.945
+      ],
+      [
+        10.4741863,
+        -66.9474232
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario Coche-La Vega; la parada central y la frecuencia requieren confirmación con residentes."
+    }
+  },
+  {
+    "id": "camioneta-plaza-baruta-hatillo",
+    "code": "BH-08",
+    "name": "Camioneta Plaza Venezuela – Baruta – El Hatillo",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.45,
+      "notes": "Monto simbólico para comparar alternativas. La tarifa puede variar si la unidad termina en Baruta o continúa hasta El Hatillo."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 20:00",
+      "frequency": "Cada 15 a 30 minutos según la demanda",
+      "notes": "Horario comunitario referencial. Algunas unidades solo van a Baruta; confirma el destino en el parabrisas antes de subir."
+    },
+    "stops": [
+      {
+        "stopId": "plaza-venezuela-parada-urbana",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "baruta-parada-centro",
+        "travelMinutes": 28
+      },
+      {
+        "stopId": "el-hatillo-parada-casco",
+        "travelMinutes": 43
+      }
+    ],
+    "coordinates": [
+      [
+        10.4952,
+        -66.8831
+      ],
+      [
+        10.487,
+        -66.881
+      ],
+      [
+        10.478,
+        -66.879
+      ],
+      [
+        10.466,
+        -66.877
+      ],
+      [
+        10.45,
+        -66.875
+      ],
+      [
+        10.4350067,
+        -66.8734682
+      ],
+      [
+        10.429,
+        -66.855
+      ],
+      [
+        10.4245977,
+        -66.8260652
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Baruta%2C%20Miranda",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario del sureste; el punto de carga en Plaza Venezuela y la continuidad a El Hatillo necesitan validación."
+    }
+  },
+  {
+    "id": "camioneta-capitolio-san-martin-fuerzas",
+    "code": "SM-09",
+    "name": "Camioneta Capitolio – San Martín – Fuerzas Armadas",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.3,
+      "notes": "Monto simbólico para comparar alternativas. No es una tarifa oficial: confirma el pasaje vigente con el conductor."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 6:00 a 19:00",
+      "frequency": "Cada 12 a 30 minutos según la demanda",
+      "notes": "Servicio comunitario referencial. La ruta puede acortarse a San Martín o desviarse por calles laterales cuando hay cierres."
+    },
+    "stops": [
+      {
+        "stopId": "capitolio-parada-suburbana",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "san-martin-parada-av",
+        "travelMinutes": 8
+      },
+      {
+        "stopId": "fuerzas-armadas-parada",
+        "travelMinutes": 16
+      }
+    ],
+    "coordinates": [
+      [
+        10.5058,
+        -66.919
+      ],
+      [
+        10.501,
+        -66.9235
+      ],
+      [
+        10.4971,
+        -66.9284
+      ],
+      [
+        10.5015,
+        -66.921
+      ],
+      [
+        10.507,
+        -66.913
+      ],
+      [
+        10.5104,
+        -66.9081
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario del centro y norte; el recorrido y los puntos de carga deben confirmarse en calle."
+    }
+  },
+  {
+    "id": "camioneta-coche-av-victoria",
+    "code": "AV-10",
+    "name": "Camioneta Coche – El Valle – Av. Victoria",
+    "operatorType": "camioneta",
+    "bidirectional": true,
+    "fareReference": {
+      "usd": 0.3,
+      "notes": "Monto simbólico para comparar alternativas. No es una tarifa oficial: confirma el pasaje vigente con el conductor."
+    },
+    "schedule": {
+      "days": "Lunes a sábado",
+      "approximateHours": "Aproximadamente de 5:30 a 19:00",
+      "frequency": "Cada 12 a 25 minutos según la demanda",
+      "notes": "Frecuencia referencial. Algunas unidades terminan en El Valle y no suben hasta la avenida Victoria; confirma en la parada."
+    },
+    "stops": [
+      {
+        "stopId": "coche-parada-centro",
+        "travelMinutes": 0
+      },
+      {
+        "stopId": "el-valle-parada-av-victoria",
+        "travelMinutes": 12
+      },
+      {
+        "stopId": "av-victoria-parada",
+        "travelMinutes": 21
+      }
+    ],
+    "coordinates": [
+      [
+        10.4576,
+        -66.9261
+      ],
+      [
+        10.4607,
+        -66.9206
+      ],
+      [
+        10.4645,
+        -66.9127
+      ],
+      [
+        10.472,
+        -66.91
+      ],
+      [
+        10.48,
+        -66.9095
+      ],
+      [
+        10.4860755,
+        -66.9093399
+      ]
+    ],
+    "dataQuality": {
+      "status": "comunitario",
+      "sourceUrl": "https://www.openstreetmap.org/search?query=Centro%20Comercial%20Victoria%20Plaza%2C%20Caracas",
+      "checkedAt": "2026-12-12",
+      "note": "Corredor comunitario hacia Av. Victoria; la parada de enlace en El Valle y el descenso final son referenciales."
+    }
+  }
+]
