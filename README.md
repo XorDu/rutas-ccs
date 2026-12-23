@@ -1,5 +1,7 @@
 # RutasCCS
 
+[![CI](https://github.com/XorDu/rutas-ccs/actions/workflows/ci.yml/badge.svg)](https://github.com/XorDu/rutas-ccs/actions/workflows/ci.yml)
+
 **Guía abierta de transporte público para Caracas y La Guaira.**
 
 RutasCCS ayuda a responder una pregunta cotidiana: **¿cómo llego?** Reúne camionetas, busetas, suburbanas, Metrobús y Metro en una sola experiencia, con paradas exactas, instrucciones de acera y el letrero que debes buscar antes de subir.
