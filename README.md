@@ -4,6 +4,8 @@
 
 **Guía abierta de transporte público para Caracas y La Guaira.**
 
+**Demo en vivo:** [https://xordu.github.io/rutas-ccs/](https://xordu.github.io/rutas-ccs/)
+
 RutasCCS ayuda a responder una pregunta cotidiana: **¿cómo llego?** Reúne camionetas, busetas, suburbanas, Metrobús y Metro en una sola experiencia, con paradas exactas, instrucciones de acera y el letrero que debes buscar antes de subir.
 
 El nombre conserva dos señales que la gente reconoce: **Rutas** por los recorridos de calle y **CCS** por el código de Caracas. La aplicación está pensada para móviles, con una interfaz rápida que no depende de claves de Google Maps ni de servicios pagos.

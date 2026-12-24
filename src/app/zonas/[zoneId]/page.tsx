@@ -14,7 +14,7 @@ import { notFound } from "next/navigation";
 import { DataQualityBadge } from "@/components/transit/DataQualityBadge";
 import { ModeBadge } from "@/components/transit/ModeBadge";
 import { StopReferenceCard } from "@/components/transit/StopReferenceCard";
-import { getRoutesForStop, getStopsForZone, getZone } from "@/lib/data";
+import { getRoutesForStop, getStopsForZone, getZone, zones } from "@/lib/data";
 import { formatDistance, formatMinutes } from "@/lib/geo";
 import { zoneKindLabels } from "@/lib/labels";
 import { findHubDestinations } from "@/lib/router";
@@ -22,6 +22,12 @@ import type { TransitRoute } from "@/lib/schemas";
 
 interface ZonePageProps {
   params: Promise<{ zoneId: string }>;
+}
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return zones.map((zone) => ({ zoneId: zone.id }));
 }
 
 export async function generateMetadata({ params }: ZonePageProps): Promise<Metadata> {

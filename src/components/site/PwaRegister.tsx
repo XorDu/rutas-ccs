@@ -8,8 +8,16 @@ export function PwaRegister() {
       return;
     }
 
+    const rawBasePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").trim().replace(/\/+$/, "");
+    const basePath =
+      rawBasePath && rawBasePath !== "/"
+        ? rawBasePath.startsWith("/")
+          ? rawBasePath
+          : `/${rawBasePath}`
+        : "";
+
     const register = () => {
-      navigator.serviceWorker.register("/sw.js").catch(() => {
+      navigator.serviceWorker.register(`${basePath}/sw.js`).catch(() => {
         // El registro es opcional; la guía funciona sin conexión solo después del primer uso.
       });
     };

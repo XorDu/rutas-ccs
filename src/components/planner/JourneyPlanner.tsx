@@ -12,7 +12,8 @@ import {
   Sparkles,
   Wallet,
 } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { useEffect, useMemo, useState } from "react";
 import { TransitMap } from "@/components/maps/TransitMap";
 import { JourneyDetails } from "@/components/planner/JourneyDetails";
 import { ZoneCombobox } from "@/components/planner/ZoneCombobox";
@@ -169,11 +170,31 @@ export function JourneyPlanner({
   initialOriginId = "los-jardines",
   initialDestinationId = "la-candelaria",
 }: JourneyPlannerProps) {
+  const searchParams = useSearchParams();
   const [originId, setOriginId] = useState(initialOriginId);
   const [destinationId, setDestinationId] = useState(initialDestinationId);
   const [sort, setSort] = useState<JourneySort>("directa");
   const [selectedSignature, setSelectedSignature] = useState<string | null>(null);
   const [preferredRouteId, setPreferredRouteId] = useState<string | null>(null);
+
+  const requestedOrigin = searchParams.get("origen");
+  const requestedDestination = searchParams.get("destino");
+
+  useEffect(() => {
+    const validOrigin = requestedOrigin && getZone(requestedOrigin) ? requestedOrigin : null;
+    const validDestination =
+      requestedDestination && getZone(requestedDestination) ? requestedDestination : null;
+    if (validOrigin) {
+      setOriginId(validOrigin);
+      setSelectedSignature(null);
+      setPreferredRouteId(null);
+    }
+    if (validDestination) {
+      setDestinationId(validDestination);
+      setSelectedSignature(null);
+      setPreferredRouteId(null);
+    }
+  }, [requestedOrigin, requestedDestination]);
 
   const origin = getZone(originId);
   const destination = getZone(destinationId);
