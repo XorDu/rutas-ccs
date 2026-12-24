@@ -5,6 +5,14 @@ import { PwaRegister } from "@/components/site/PwaRegister";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { SiteHeader } from "@/components/site/SiteHeader";
 
+const rawBasePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? "").trim().replace(/\/+$/, "");
+const basePath =
+  rawBasePath && rawBasePath !== "/"
+    ? rawBasePath.startsWith("/")
+      ? rawBasePath
+      : `/${rawBasePath}`
+    : "";
+
 export const metadata: Metadata = {
   title: {
     default: "RutasCCS · Cómo llegar en Caracas y La Guaira",
@@ -13,7 +21,7 @@ export const metadata: Metadata = {
   description:
     "Guía abierta de camionetas, busetas, Metrobús y Metro para moverte por Caracas y La Guaira. Rutas claras, paradas exactas y referencias de calle.",
   applicationName: "RutasCCS",
-  manifest: "/manifest.webmanifest",
+  manifest: `${basePath}/manifest.webmanifest`,
   appleWebApp: {
     capable: true,
     title: "RutasCCS",

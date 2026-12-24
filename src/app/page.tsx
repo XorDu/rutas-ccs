@@ -8,8 +8,9 @@ import {
 } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Suspense } from "react";
 import { JourneyPlanner } from "@/components/planner/JourneyPlanner";
-import { getZone, routes, stops, zones } from "@/lib/data";
+import { routes, stops, zones } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "Cómo llegar en Caracas y La Guaira",
@@ -17,21 +18,7 @@ export const metadata: Metadata = {
     "Planifica viajes en camioneta, buseta, Metrobús y Metro con paradas exactas, referencias de calle y alternativas puerta a puerta.",
 };
 
-interface HomePageProps {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
-}
-
-function firstValue(value: string | string[] | undefined): string | undefined {
-  return Array.isArray(value) ? value[0] : value;
-}
-
-export default async function HomePage({ searchParams }: HomePageProps) {
-  const params = await searchParams;
-  const requestedOrigin = firstValue(params.origen);
-  const requestedDestination = firstValue(params.destino);
-  const initialOriginId = requestedOrigin && getZone(requestedOrigin) ? requestedOrigin : "los-jardines";
-  const initialDestinationId =
-    requestedDestination && getZone(requestedDestination) ? requestedDestination : "la-candelaria";
+export default function HomePage() {
   const stats = [
     [zones.length, "zonas y estaciones"],
     [stops.length, "paradas de calle"],
@@ -118,11 +105,15 @@ export default async function HomePage({ searchParams }: HomePageProps) {
       </section>
 
       <div className="mt-6 sm:mt-8">
-        <JourneyPlanner
-          key={`${initialOriginId}:${initialDestinationId}`}
-          initialOriginId={initialOriginId}
-          initialDestinationId={initialDestinationId}
-        />
+        <Suspense
+          fallback={
+            <div className="card-surface p-6 text-sm font-semibold text-ink/55">
+              Cargando planificador de rutas...
+            </div>
+          }
+        >
+          <JourneyPlanner />
+        </Suspense>
       </div>
 
       <section className="mt-8 grid gap-3 md:grid-cols-3" aria-label="Cómo funciona RutasCCS">
